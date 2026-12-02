@@ -59,6 +59,11 @@ error. "Revisa todo antes de enviarme": validar cada archivo antes de mandarlo.
 - 3924.10: NA01 juegos / NA02 surtidos / NA03 individuales; PA material
   01 PE, 02 PP, 03 melamina, 04 acrilico, 05 PS, 06 PVC, 00 otro.
   Sufijo item `NO=BIBERONES`.
+- 3924.90 esponjas de limpieza (Scrub Daddy, poliuretano): NA03 presentados
+  individualmente - NB02 otros articulos de uso domestico - PA00 (PU no esta en
+  la lista). NA: NA01 juegos/NA02 surtidos/NA03 individual; NB: NB01 utensilios
+  domesticos/NB02 otros art. domesticos/NB03 higiene o tocador.
+  Scour Daddy (malla sin grano abrasivo) NO va en 6805: queda 3924.90.
 - 5514 textiles: ZA ancho cm, ZB g/m2, ZC % sintetico, ZD % algodon.
 - 7013.49 (vidrio): sin sufijos.
 - 3401.11.90 toallitas humedas (Agubaby): NA06 (papel, guata, fieltro y tela sin

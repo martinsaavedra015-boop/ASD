@@ -1,5 +1,5 @@
 __pycache__/
 *.pyc
-cache/*.json
+cache/arancel_index.json
 salidas/*
 !salidas/.gitkeep

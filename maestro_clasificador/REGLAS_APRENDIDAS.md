@@ -1,0 +1,120 @@
+# Reglas aprendidas con el usuario (OBLIGATORIAS en todas las sesiones)
+
+Usuario: despachante SAAVEDRA NIELSEN MARTIN IGNACIO (RUC 40376770),
+trabaja en espanol, sistema KITAPP 2.0 (DNIT). Todo lo de este archivo fue
+corregido o aclarado por el usuario: NO volver a preguntarlo ni repetir el
+error. "Revisa todo antes de enviarme": validar cada archivo antes de mandarlo.
+
+## 1. CSV / XLSX del ORDEN
+
+- Sin fila de titulos, sin BOM, sin comillas, ASCII (sin tildes ni n con tilde).
+  Hoja ORDEN del XLSX igual (sin encabezado, celdas texto).
+- Correr `python3 src/validar_csv.py salidas/<archivo>.csv` antes de entregar.
+- Cantidad decimal en la descripcion con coma: `EN 24475,20 KILOGRAMO`.
+- Pesos bruto y neto SIEMPRE cargados; si no vienen por item, prorratear.
+  La suma de brutos debe ser EXACTA al bruto de la guia/BL (el sistema
+  rechaza "peso bultos 759 <> items 759,73"). Bruto nunca menor que neto.
+- Un item por NCM (no separar por factura ni por certificado). Varios
+  certificados/facturas en el mismo item: `CERTIFICADORIGEN=A / B / C`.
+  Facturas "entre barras": `4493/4494/4495`.
+- EXCEPCION: si la autorizacion DINAVISA NO esta agrupada por partida, un item
+  por cada linea de la DINAVISA. NUNCA ponerlas como subitems ("no puede ser
+  sub item").
+- Tipo de item: N normal; **M materia prima** (programas de produccion /
+  maquila, ej. Dulce Hogar PPA 9920); G cuando corresponda.
+- Materia prima: UN item por cada solicitud de liberacion de MP. Flete y
+  seguro se prorratean por FOB. Seguro estimado 1 % del FOB si no hay poliza.
+- Si hay certificado de origen MERCOSUR/ACE: acuerdo `MERCOSUR` (o el ACE).
+- El certificado de origen manda; si el CO trae otra partida, mantener la del
+  CO salvo error grave (avisar).
+- Marca: la que figura en el producto/documento (ej. "FARIAS E KLEIN",
+  "DR.ALTHEA"); ML marca libre por defecto.
+- El NCM sale de lo que ES el producto, no de que permiso pide (avisar si el
+  usuario lo cambia para evitar un permiso, ej. INTN).
+- Productos electricos (ej. aspiradora nasal electrica) se clasifican como
+  aparato electrico/bomba, no como articulo manual.
+- Facturas comerciales mandan sobre el despacho provisorio (origen por
+  linea, incoterm, fecha).
+- Un despacho "unificado" lleva SOLO las facturas que el usuario indica
+  (ej. Roenav: Friesenfeld + Alkar, NRF NO).
+
+## 2. Sufijos y subfijos
+
+- Sufijos/subfijos se pasan EN EL CHAT, nunca dentro del CSV.
+- Formato de entrega: tabla por item con sufijos del item + subfijos.
+- Cosmeticos 3304.99.10: NA01 cremas de belleza, NA02 cremas nutritivas,
+  NA03 lociones tonicas, NA00 ninguna. NB envase: 01 rociador, 02 dosificador,
+  03 ampollas, 04 potes, 05 pomos, 06 latas, 07 tubos, 00. NC00.
+  ZA = contenido neto en ml por envase, ZB = envases por caja.
+- 3304.99.90: NA05 antisolares (+ NB envase); mascarilla NA00-NB00.
+- Sufijos de item 3304: `OPCIO1=ISCPOSICION NO=MUESTRAS OPCIO1=PRODDIVERSOS`
+  (el sistema puede mostrar OPCIO2 en ISCPOSICION; es normal).
+- 3401.30: `NO=MUESTRAS OPCIO1=PRODDIVERSOS` + documento `AUTORIZALPIDOMI=`
+  (LPI del MIC).
+- PRODDIVERSOS: OPCIO1 = PARA USO HUMANO (VENTANILLA UNICA DEL IMPORTADOR)
+  -> la que va cuando la DINAVISA es por VUI. OPCIO2 = uso humano sistema
+  convencional. OPCIO3 = uso VETERINARIO (no usar en cosmeticos).
+- Documento DINAVISA en todos los items: `AUTODINAVISA=<nro solicitud>`.
+- Champu/acondicionador (Ballerina): NA01 para acondicionadores; ZA/ZB.
+- 3924.10: NA01 juegos / NA02 surtidos / NA03 individuales; PA material
+  01 PE, 02 PP, 03 melamina, 04 acrilico, 05 PS, 06 PVC, 00 otro.
+  Sufijo item `NO=BIBERONES`.
+- 5514 textiles: ZA ancho cm, ZB g/m2, ZC % sintetico, ZD % algodon.
+- 7013.49 (vidrio): sin sufijos.
+- `NO=AEROPARTES`, `NO=DESECHOSTOXICOS` son respuestas "NO" correctas.
+
+## 3. Identificadores de aduana
+
+Estan en `cache/identificadores_aprendidos.json` (versionado). Si el
+usuario pasa un identificador, guardarlo ahi. No adivinar letras: si no esta,
+preguntar (ej. 8544.20.00 es .000M, NO X).
+
+## 4. Codigos de pais
+
+USA 400, China 720, Corea del Sur 728, Brasil 508, Chile 512, Espana 011,
+Portugal 010, India 664, Taiwan 736, Turquia 052, Nueva Zelanda 804,
+Rumania 066, Alemania 004, Colombia 480.
+
+## 5. Estimacion de tasas (planilla `plantillas/ESTIMAR_TASA_ANNP.xlsx`)
+
+- CDE (ANNP Ciudad del Este): almacenaje por tramo de valor 0,50 % hasta
+  USD 20k; 0,475 % hasta 50k; 0,45 % hasta 100k; 0,40 % hasta 200k; 0,35 %
+  mas. Servicios = (kg + tara camion: PY 9.600 / BR 16.100) x 2,8 Gs
+  + 15.000/dia estacionamiento + 15.000 bascula, redondeo a 100. + Sofia
+  31.930 + red bancaria ~5.800. IVA 10 %. Si va a deposito sin camion en
+  recinto, servicios varios ~2.200 (caso Farias real 611.830).
+- ENC (Encarnacion): almacenaje 0,425 % tramo 50-100k; servicios t x 2.000
+  + 20.000 acceso remolque + 20.000 bascula + 20.000/dia + 20.000
+  estacionamiento remolque. Sin Sofia. IVA 10 %.
+- AERO (DINAC): 1,3 % del valor imponible primeros 10 dias + USD 1/m3;
+  IVA 10 % sobre tasa + comision CDAP 19.299 sin IVA (calibrado Atenas 231.116).
+- El usuario lo quiere SOLO para estimar.
+
+## 6. Planillas modelo (`plantillas/`)
+
+- DINAVISA (carga de autorizacion), LPI MIC, liberacion de MP (una
+  solicitud por partida de MP; produccion = metros / consumo por unidad que da
+  el usuario, ej. 1,38 m/u), estimacion de tasas.
+
+## 7. PDFs y fotos
+
+- Fotos de comprobantes -> PDF A4 estilo CamScanner con
+  `src/escanear_foto.py` (recorte de 4 esquinas, fondo blanco, alto contraste).
+- Nombre del archivo EXACTO como lo pide el usuario (ej. "FACTURA DE
+  FOTOCOPIAS.pdf", "FACTURA DE TASA PORTUARIA.pdf"), uno por documento
+  ("por separado"), en una carpeta por operacion.
+- "Unificar expediente": un solo PDF en el orden indicado, sin las
+  liquidaciones si el usuario lo dice.
+
+## 8. Verificacion de provisorios
+
+Comparar contra factura/CO/guia: FOB, flete, seguro, bultos, bruto, neto,
+NCM, cantidades, origen, acuerdo, marca, sufijos, documentos a presentar
+(AUTODINAVISA, AUTORIZALPIDOMI, CERTIFICADORIGEN) y condicion de pago
+("TT in advance" = contado/anticipado; credito solo si hay plazo).
+
+## 9. Historial
+
+- `historial/`: todos los ORDEN CSV entregados (referencia de clasificacion
+  por proveedor). `cache/ncm_confirmados.json` incluye cada item y subitem
+  entregado con su NCM: buscar ahi primero.

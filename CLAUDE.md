@@ -6,11 +6,16 @@ archivos ORDEN+NOTAS para despachos aduaneros en Paraguay.
 
 Todo el código, datos de referencia y la documentación completa del flujo
 están en `maestro_clasificador/`. **Antes de hacer cualquier otra cosa, leer
-`maestro_clasificador/README.md`** — ahí está la arquitectura, el flujo de
+`maestro_clasificador/README.md` y `maestro_clasificador/REGLAS_APRENDIDAS.md`** — ahí está la arquitectura, el flujo de
 uso paso a paso y las reglas de negocio ya confirmadas (no volver a
 preguntarlas).
 
 ## Correcciones del usuario (NO repetir errores)
+
+- Todas las correcciones acumuladas (sufijos, tasas, codigos de pais,
+  planillas, PDFs, DINAVISA, MP) estan en `maestro_clasificador/REGLAS_APRENDIDAS.md`.
+  Son obligatorias. Cada nueva aclaracion del usuario se agrega ahi y se
+  commitea; los identificadores nuevos van a `cache/identificadores_aprendidos.json`.
 
 - CSV **y hoja ORDEN del XLSX**: **sin fila de titulos/encabezado**, sin BOM
   y sin comillas. Celdas del XLSX como texto

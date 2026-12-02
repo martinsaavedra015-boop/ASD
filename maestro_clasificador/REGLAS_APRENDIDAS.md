@@ -61,6 +61,8 @@ error. "Revisa todo antes de enviarme": validar cada archivo antes de mandarlo.
   Sufijo item `NO=BIBERONES`.
 - 5514 textiles: ZA ancho cm, ZB g/m2, ZC % sintetico, ZD % algodon.
 - 7013.49 (vidrio): sin sufijos.
+- 3401.11.90 toallitas humedas (Agubaby): NA06 (papel, guata, fieltro y tela sin
+  tejer impregnados de jabon o detergente), en cada subitem.
 - `NO=AEROPARTES`, `NO=DESECHOSTOXICOS` son respuestas "NO" correctas.
 
 ## 3. Identificadores de aduana

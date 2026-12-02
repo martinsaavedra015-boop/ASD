@@ -62,7 +62,7 @@ error. "Revisa todo antes de enviarme": validar cada archivo antes de mandarlo.
 - 5514 textiles: ZA ancho cm, ZB g/m2, ZC % sintetico, ZD % algodon.
 - 7013.49 (vidrio): sin sufijos.
 - 3401.11.90 toallitas humedas (Agubaby): NA06 (papel, guata, fieltro y tela sin
-  tejer impregnados de jabon o detergente), en cada subitem.
+  tejer impregnados de jabon o detergente) - NB00 - NC00 (no moldeados), en cada subitem.
 - `NO=AEROPARTES`, `NO=DESECHOSTOXICOS` son respuestas "NO" correctas.
 
 ## 3. Identificadores de aduana

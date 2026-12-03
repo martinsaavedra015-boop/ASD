@@ -106,10 +106,9 @@ Rumania 066, Alemania 004, Colombia 480.
 
 ## 6. Planillas modelo (`plantillas/`)
 
-- Excel del usuario se cerro ("encontro un problema") con un xlsx grabado por openpyxl
-  (inlineStr, sin valores calculados). Antes de entregar CUALQUIER xlsx, regrabarlo con
-  `soffice --headless --convert-to xlsx:"Calc MS Excel 2007 XML" --outdir <dir> <archivo>`.
-
+- Excel del usuario se cerro ("encontro un problema") con xlsx grabados por openpyxl y por
+  LibreOffice. Para la planilla DINAVISA usar `src/planilla_dinavisa_xml.py` (edita el XML del
+  modelo del usuario, misma estructura que su Excel).
 - DINAVISA: el usuario usa el formato CORTO `plantillas/PLANILLA_DINAVISA_CORTA_MILENA.xlsx`
   (Hoja1, encabezado fila 4: B NCM, C RS, D VENCIMIENTO, E DESCRIPCION, F descripcion+medida,
   G FABRICANTE, H PAIS, I ACLARACION, J CANT CAJAS, K UNIDADES, L NETO, M BRUTO, N FOB; totales =SUM).

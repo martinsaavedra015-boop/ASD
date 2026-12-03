@@ -24,7 +24,10 @@ error. "Revisa todo antes de enviarme": validar cada archivo antes de mandarlo.
   maquila, ej. Dulce Hogar PPA 9920); G cuando corresponda.
 - Materia prima: UN item por cada solicitud de liberacion de MP. Flete y
   seguro se prorratean por FOB. Seguro estimado 1 % del FOB si no hay poliza.
-- Si hay certificado de origen MERCOSUR/ACE: acuerdo `MERCOSUR` (o el ACE).
+- Si hay certificado de origen MERCOSUR/ACE: acuerdo `MERCOSUR` (o el ACE). Valores validos
+  del campo: MERCOSUR, MERCOCHILE, MERCOPERU, MERCOBOLIVIA, SIN ACUERDO. CO bajo ACE 74
+  (automotriz PY-BR, ej. remolque Farias e Klein FK 137) -> SIN ACUERDO hasta que el usuario
+  confirme como se aplica la preferencia.
 - El certificado de origen manda; si el CO trae otra partida, mantener la del
   CO salvo error grave (avisar).
 - Marca: la que figura en el producto/documento (ej. "FARIAS E KLEIN",

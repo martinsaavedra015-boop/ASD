@@ -102,7 +102,14 @@ Rumania 066, Alemania 004, Colombia 480.
 
 ## 6. Planillas modelo (`plantillas/`)
 
-- DINAVISA (carga de autorizacion), LPI MIC, liberacion de MP (una
+- DINAVISA: el usuario usa el formato CORTO `plantillas/PLANILLA_DINAVISA_CORTA_MILENA.xlsx`
+  (Hoja1, encabezado fila 4: B NCM, C RS, D VENCIMIENTO, E DESCRIPCION, F descripcion+medida,
+  G FABRICANTE, H PAIS, I ACLARACION, J CANT CAJAS, K UNIDADES, L NETO, M BRUTO, N FOB; totales =SUM).
+  Nilcos/MILENA (Fujian Time and Tianhe): 9619.00.00.900D, toallas RS 004704-01-DM, protectores
+  004702-01-DM (vencen 18/01/2027), pais 720, protector 155mm de factura se declara 160MM.
+  Una linea por item de factura; kilos de la lista de empaque. Junto con la planilla pasar los PDF
+  separados en carpeta por embarque: `01. FACTURA <nro>.pdf`, `02. LISTA DE EMPAQUE.pdf`, `03. BL <nro>.pdf`.
+- LPI MIC, liberacion de MP (una
   solicitud por partida de MP; produccion = metros / consumo por unidad que da
   el usuario, ej. 1,38 m/u), estimacion de tasas.
 

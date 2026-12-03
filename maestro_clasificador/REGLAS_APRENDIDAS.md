@@ -98,6 +98,10 @@ Rumania 066, Alemania 004, Colombia 480.
 - PUERTO SEGURO FLUVIAL (Villeta), dato real 02/12/2026 (Ambiental 19111M, 1x40HC):
   tasa import fluvial FCL 1.499.155 + manipuleo 139.871 + PBIP 153.859 + bascula
   139.871 + enlace Sofia 104.904 = Gs 2.037.660 IVA incluido (cotiz. 6.357,79).
+- CAACUPE-MI (puerto privado Asuncion), dato real 03/12/2026 (Complast 558360, 2 contenedores,
+  50.564 kg, valor imponible Gs 377.321.274): tasa portuaria Gs 2.445.601 por contenedor IVA incl.
+  (bascula, manipuleo, PBIP, EIR, cierre y periodo de contenedor en 0). Total 4.891.202; si el
+  importador es agente de retencion se descuenta retencion IVA 70 % (311.258) -> a pagar 4.579.944.
 - El usuario lo quiere SOLO para estimar.
 
 ## 6. Planillas modelo (`plantillas/`)

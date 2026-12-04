@@ -117,6 +117,9 @@ Rumania 066, Alemania 004, Colombia 480.
   G FABRICANTE, H PAIS, I ACLARACION, J CANT CAJAS, K UNIDADES, L NETO, M BRUTO, N FOB; totales =SUM).
   Nilcos/MILENA (Fujian Time and Tianhe): 9619.00.00.900D, toallas RS 004704-01-DM, protectores
   004702-01-DM (vencen 18/01/2027), pais 720, protector 155mm de factura se declara 160MM.
+  004702 (cert. 22/08/2025 + notif. 29/08 y 12/12/2025) cubre 160MM/180MM en bolsas de 8, 15, 20 y 30
+  (y Black 15/20/30). 004704 notif. 02/05/2025: toallas 160 sin alas, 220 ultrafina, 240 normal y
+  clasica, 290 nocturna, 350 ultrafina nocturna. En la VUI, protectores SIEMPRE con 004702.
   Una linea por item de factura; kilos de la lista de empaque. Junto con la planilla pasar los PDF
   separados en carpeta por embarque: `01. FACTURA <nro>.pdf`, `02. LISTA DE EMPAQUE.pdf`, `03. BL <nro>.pdf`.
 - LPI MIC, liberacion de MP (una

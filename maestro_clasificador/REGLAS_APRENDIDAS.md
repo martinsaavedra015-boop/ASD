@@ -31,6 +31,10 @@ error. "Revisa todo antes de enviarme": validar cada archivo antes de mandarlo.
   SIN ACUERDO: `ACE 74` da "ERROR AL VALIDAR ARCHIVO CSV ACUERDO INVALIDO" (despacho 573).
   CO bajo ACE 74 (automotriz PY-BR, ej. remolque Farias e Klein FK 137) -> en el CSV
   `SIN ACUERDO` (decision del usuario); igual pasar en el chat CERTIFICADORIGEN=<nro del CO>.
+  Lista de acuerdos del item en KITAPP (codigo - descripcion): `AAP.CE 74` (AAP.CE NRO. 74 CON
+  BRASIL), `ALADI-PAR4` (ALADI PAR 4), MERCOBOLIVIA (ACE 36), MERCOCHILE (ACE 35), MERCOPERU
+  (ACE 58), MERCOSUR (AR-BR-PY-UY ACE 18), SIN ACUERDO. Para CO del ACE 74: elegir a mano
+  `AAP.CE 74` en el item despues de subir el CSV (o probar ese codigo en el CSV, no confirmado).
 - El certificado de origen manda; si el CO trae otra partida, mantener la del
   CO salvo error grave (avisar).
 - Marca: la que figura en el producto/documento (ej. "FARIAS E KLEIN",

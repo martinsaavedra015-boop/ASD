@@ -27,7 +27,10 @@ error. "Revisa todo antes de enviarme": validar cada archivo antes de mandarlo.
 - Si hay certificado de origen MERCOSUR/ACE: acuerdo `MERCOSUR` (o el ACE). Valores validos
   habituales: MERCOSUR, MERCOCHILE, MERCOPERU, MERCOBOLIVIA, SIN ACUERDO. REGLA DEL USUARIO:
   "tener en cuenta el AC del C.O." -> el acuerdo del item es SIEMPRE el que figura en el
-  certificado (ej. CO bajo ACE 74 automotriz PY-BR, remolque Farias e Klein FK 137 -> `ACE 74`).
+  certificado, PERO el CSV de KITAPP SOLO acepta MERCOSUR, MERCOCHILE, MERCOPERU, MERCOBOLIVIA,
+  SIN ACUERDO: `ACE 74` da "ERROR AL VALIDAR ARCHIVO CSV ACUERDO INVALIDO" (despacho 573).
+  CO bajo ACE 74 (automotriz PY-BR, ej. remolque Farias e Klein FK 137) -> en el CSV
+  `SIN ACUERDO` (decision del usuario); igual pasar en el chat CERTIFICADORIGEN=<nro del CO>.
 - El certificado de origen manda; si el CO trae otra partida, mantener la del
   CO salvo error grave (avisar).
 - Marca: la que figura en el producto/documento (ej. "FARIAS E KLEIN",

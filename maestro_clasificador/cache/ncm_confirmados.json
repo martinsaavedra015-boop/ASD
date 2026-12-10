@@ -7744,5 +7744,17 @@
     "ncm_completo": "7009.92.00.000D",
     "dato_que_completo": "Certificado de origen MERCOSUR BR057A18260609836200",
     "fecha": "2026-12-04"
+  },
+  "ascensor completo desarmado metropolis elevator (inelec)": {
+    "descripcion_original": "ASCENSOR completo desarmado METROPOLIS ELEVATOR (INELEC)",
+    "ncm_completo": "8428.10.00.000Z",
+    "dato_que_completo": "BL WLLSH2609143 NCM 842810, factura MD260723",
+    "fecha": "2026-12-10"
+  },
+  "control de acceso tf1 para ascensor huella contrasena tags metropolis (inelec)": {
+    "descripcion_original": "CONTROL DE ACCESO TF1 para ascensor huella contrasena tags METROPOLIS (INELEC)",
+    "ncm_completo": "8431.31.10.000Q",
+    "dato_que_completo": "confianza MEDIA; alternativa 8543.70.99",
+    "fecha": "2026-12-10"
   }
 }

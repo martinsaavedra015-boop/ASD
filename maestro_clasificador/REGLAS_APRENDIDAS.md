@@ -155,3 +155,5 @@ NCM, cantidades, origen, acuerdo, marca, sufijos, documentos a presentar
 - `historial/`: todos los ORDEN CSV entregados (referencia de clasificacion
   por proveedor). `cache/ncm_confirmados.json` incluye cada item y subitem
   entregado con su NCM: buscar ahi primero.
+- Descuentos de la factura (ej. Agromilker/Alvorada -225): declarar el FOB bruto de la factura
+  en el CSV y el descuento como AJUSTE A DEDUCIR en la caratula (no prorratearlo en el precio).

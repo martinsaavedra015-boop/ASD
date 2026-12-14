@@ -157,3 +157,13 @@ NCM, cantidades, origen, acuerdo, marca, sufijos, documentos a presentar
   entregado con su NCM: buscar ahi primero.
 - Descuentos de la factura (ej. Agromilker/Alvorada -225): declarar el FOB bruto de la factura
   en el CSV y el descuento como AJUSTE A DEDUCIR en la caratula (no prorratearlo en el precio).
+
+## Material promocional / accesorios sin valor (Mileto INV2059404, 14/12/2026)
+- Material promocional o accesorios que vienen a USD 0 junto con la mercaderia
+  principal (logos, carteles, kits de muestras, folletos, cubiertas): NO van como
+  item aparte. Se mencionan en la descripcion del subitem principal al que
+  acompañan (ej. "SPA ... CON CUBIERTA ... Y MATERIAL PROMOCIONAL LOGO 5 CARTELES
+  ...") y su valor va incluido en el de ese item. Sus kilos van dentro del peso.
+- Mercaderia principal a USD 0 (ej. spa "showroom support"): calcular valor
+  referencial = precio de lista (MSRP) x relacion precio factura/MSRP de modelos
+  de la misma factura; explicarlo en NOTAS.

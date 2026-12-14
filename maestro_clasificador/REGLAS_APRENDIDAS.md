@@ -78,6 +78,12 @@ error. "Revisa todo antes de enviarme": validar cada archivo antes de mandarlo.
 - 7013.49 (vidrio): sin sufijos.
 - 3306.10 pasta dental (Nilcos LUK): subfijos por subitem ZA = contenido neto en
   GRAMOS por envase, ZB = cantidad de envases por caja (unidades / cajas del PL).
+- 3401.11.90 JABON DE TOCADOR en barra AUVE (Nilcos/Bilal Sabuncu), segun despacho
+  oficializado 26038IC04006072U: sufijos de item `NO=DESECHOSTOXICOS NO=MUESTRAS`;
+  documento `AUTORIZALPIDOMI=<LPI MIC>` (+ `AUTODINAVISA=` si hay DINAVISA);
+  subfijo por subitem `NA00-NB00-NC00-ZA(gramos 6 dig)-ZB(unid por caja 6 dig)`,
+  ej. 125 g x 72 = `NA00-NB00-NC00-ZA(000125)-ZB(000072)`. Descuento "paper
+  refundation" como AJUSTE A DEDUCIR.
 - 3401.11.90 toallitas humedas (Agubaby): NA06 (papel, guata, fieltro y tela sin
   tejer impregnados de jabon o detergente) - NB00 - NC00 (no moldeados), en cada subitem.
 - `NO=AEROPARTES`, `NO=DESECHOSTOXICOS` son respuestas "NO" correctas.

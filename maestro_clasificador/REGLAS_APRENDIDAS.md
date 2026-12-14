@@ -164,7 +164,8 @@ NCM, cantidades, origen, acuerdo, marca, sufijos, documentos a presentar
   item aparte. Se mencionan en la descripcion del subitem principal al que
   acompañan (ej. "SPA ... CON CUBIERTA ... Y MATERIAL PROMOCIONAL LOGO 5 CARTELES
   ...") y su valor va incluido en el de ese item. Sus kilos van dentro del peso.
-- Mercaderia a USD 0 en factura (ej. spa "showroom support", cubiertas): se
-  declara en 0,00 tal cual factura. NO calcular ni agregar valor referencial
-  (corregido por el usuario 14/12/2026). Las cubiertas/covers van dentro de la
-  descripcion del spa.
+- Mercaderia PRINCIPAL a USD 0 en factura (ej. spa ENVOY "showroom support"):
+  SI estimar valor referencial = MSRP x relacion precio factura/MSRP de modelos
+  de la misma factura; explicar en NOTAS (corregido por el usuario 14/12/2026).
+- Accesorios a USD 0 (cubiertas/covers, material promocional): NO agregar valor
+  referencial; van dentro de la descripcion del spa/item principal.

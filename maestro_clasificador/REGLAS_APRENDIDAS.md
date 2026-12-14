@@ -76,6 +76,8 @@ error. "Revisa todo antes de enviarme": validar cada archivo antes de mandarlo.
   Scour Daddy (malla sin grano abrasivo) NO va en 6805: queda 3924.90.
 - 5514 textiles: ZA ancho cm, ZB g/m2, ZC % sintetico, ZD % algodon.
 - 7013.49 (vidrio): sin sufijos.
+- 3306.10 pasta dental (Nilcos LUK): subfijos por subitem ZA = contenido neto en
+  GRAMOS por envase, ZB = cantidad de envases por caja (unidades / cajas del PL).
 - 3401.11.90 toallitas humedas (Agubaby): NA06 (papel, guata, fieltro y tela sin
   tejer impregnados de jabon o detergente) - NB00 - NC00 (no moldeados), en cada subitem.
 - `NO=AEROPARTES`, `NO=DESECHOSTOXICOS` son respuestas "NO" correctas.

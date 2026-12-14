@@ -7768,5 +7768,29 @@
     "ncm_completo": "8507.60.00.000R",
     "dato_que_completo": "factura 85076000",
     "fecha": "2026-12-14"
+  },
+  "spa hidromasaje hot spring / endless pools (watkins)": {
+    "descripcion_original": "SPA HIDROMASAJE HOT SPRING / ENDLESS POOLS (WATKINS)",
+    "ncm_completo": "9019.10.00",
+    "dato_que_completo": "Mileto INV2059404 - confianza MEDIA-ALTA, HS BL 9019.10",
+    "fecha": "2026-12-14"
+  },
+  "cold plunge vigor bañera inmersion en frio con chiller (watkins)": {
+    "descripcion_original": "COLD PLUNGE VIGOR BAÑERA INMERSION EN FRIO CON CHILLER (WATKINS)",
+    "ncm_completo": "8418.69.99",
+    "dato_que_completo": "Mileto INV2059404 - confianza MEDIA, alternativa 9019.10.00",
+    "fecha": "2026-12-14"
+  },
+  "ozonizador spa fw-3 hot spot (watkins)": {
+    "descripcion_original": "OZONIZADOR SPA FW-3 HOT SPOT (WATKINS)",
+    "ncm_completo": "8421.21.00",
+    "dato_que_completo": "Mileto INV2059404 - confianza MEDIA, alternativa 8543.70.99",
+    "fecha": "2026-12-14"
+  },
+  "escalon plastico para spa everwood / molded step (watkins)": {
+    "descripcion_original": "ESCALON PLASTICO PARA SPA EVERWOOD / MOLDED STEP (WATKINS)",
+    "ncm_completo": "3926.90.90",
+    "dato_que_completo": "Mileto INV2059404 - confianza MEDIA",
+    "fecha": "2026-12-14"
   }
 }

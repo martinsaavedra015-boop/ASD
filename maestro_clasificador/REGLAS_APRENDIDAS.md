@@ -159,6 +159,8 @@ Rumania 066, Alemania 004, Colombia 480.
   50.564 kg, valor imponible Gs 377.321.274): tasa portuaria Gs 2.445.601 por contenedor IVA incl.
   (bascula, manipuleo, PBIP, EIR, cierre y periodo de contenedor en 0). Total 4.891.202; si el
   importador es agente de retencion se descuenta retencion IVA 70 % (311.258) -> a pagar 4.579.944.
+- CANON (mandato electronico) = 2,5 jornales = Gs 292.692 por despacho (dato de
+  liquidaciones 2026). "Canon + tasa" = 292.692 + tasa ANNP estimada.
 - El usuario lo quiere SOLO para estimar.
 
 ## 6. Planillas modelo (`plantillas/`)

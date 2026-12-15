@@ -95,6 +95,10 @@ error. "Revisa todo antes de enviarme": validar cada archivo antes de mandarlo.
   tejer impregnados de jabon o detergente) - NB00 - NC00 (no moldeados), en cada subitem.
 - `NO=AEROPARTES`, `NO=DESECHOSTOXICOS` son respuestas "NO" correctas.
 
+- 6116.10 guantes de punto recubiertos (Cosbe BTB 200.01, guantes de arquero):
+  subfijo por subitem PA01=Guantes (opciones KITAPP: PA00 ninguna, PA01 guantes,
+  PA02 mitones, PA03 manoplas). 6216.00 probablemente igual (confirmar en KITAPP).
+
 ## 3. Identificadores de aduana
 
 Estan en `cache/identificadores_aprendidos.json` (versionado). Si el

@@ -39,6 +39,9 @@ error. "Revisa todo antes de enviarme": validar cada archivo antes de mandarlo.
   CO salvo error grave (avisar).
 - Marca: la que figura en el producto/documento (ej. "FARIAS E KLEIN",
   "DR.ALTHEA"); ML marca libre por defecto.
+  Si la marca NO figura en ningun documento, se pone el PROVEEDOR
+  (exportador/fabricante) como marca, nunca "SIN MARCA" (ej. Cosbe BTB 200.01
+  -> SHEIKHAN SPORTS).
 - El NCM sale de lo que ES el producto, no de que permiso pide (avisar si el
   usuario lo cambia para evitar un permiso, ej. INTN).
 - Productos electricos (ej. aspiradora nasal electrica) se clasifican como

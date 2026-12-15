@@ -100,6 +100,8 @@ error. "Revisa todo antes de enviarme": validar cada archivo antes de mandarlo.
   PA02 mitones, PA03 manoplas). 6216.00 probablemente igual (confirmar en KITAPP).
   Luego PB = destinatario: PB01 hombres, PB02 mujeres, PB03 ninas o ninos, PB00
   ninguna. Guantes adulto talles 8-11 -> PA01-PB01; junior talles 4-7 -> PA01-PB03.
+  Luego PC = recubrimiento: PC01 caucho, PC02 cuero, PC03 plastico, PC00 ninguna.
+  Guantes de arquero (palma de latex = caucho) -> PA01-PB01-PC01.
 
 ## 3. Identificadores de aduana
 

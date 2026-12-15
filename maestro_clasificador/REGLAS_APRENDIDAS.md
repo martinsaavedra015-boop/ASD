@@ -105,6 +105,11 @@ error. "Revisa todo antes de enviarme": validar cada archivo antes de mandarlo.
   Luego ZA = porcentaje del componente mayoritario en peso (valor). Los docs de
   Cosbe no traen composicion: se estimo 60 (latex); pedir composicion al proveedor.
 
+- UNIDAD ESTADISTICA distinta de la declarada: KITAPP convierte y rechaza con
+  "La cantidad estadistica no es igual a la cantidad unidad declarada al realizar
+  la conversion". 6116.10 (guantes): declarada PAR (08), estadistica UNIDAD (07)
+  -> cant. estadistica = pares x 2 (item y subitems). Aplicado tambien a 6216.00.
+
 ## 3. Identificadores de aduana
 
 Estan en `cache/identificadores_aprendidos.json` (versionado). Si el

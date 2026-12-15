@@ -114,6 +114,12 @@ error. "Revisa todo antes de enviarme": validar cada archivo antes de mandarlo.
   referencial): 6116.10 guantes de arquero -> "GUANTES DE PUNTO, RECUBIERTOS CON
   PLASTICO O CAUCHO" (no LOS DEMAS). Cosbe BTB 200.01, Pakistan.
 
+- 6216.00 guantes no de punto (junior de arquero Cosbe): sufijos NA01 Guantes,
+  NB (destinatario; junior -> ninos si existe la opcion), NC = mezcla textil
+  (NC01 seda, NC02 poliester, NC03 nylon, NC04 rayon, NC05 algodon, NC06 lana,
+  NC07 pelo fino, NC08 lino, NC09 acetato, NC03 con plastico, NC00 ninguna):
+  sin opcion caucho -> NC02 poliester (dorso textil tipico).
+
 ## 3. Identificadores de aduana
 
 Estan en `cache/identificadores_aprendidos.json` (versionado). Si el

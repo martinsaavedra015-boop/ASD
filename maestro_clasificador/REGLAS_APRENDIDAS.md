@@ -48,6 +48,10 @@ error. "Revisa todo antes de enviarme": validar cada archivo antes de mandarlo.
 - Un despacho "unificado" lleva SOLO las facturas que el usuario indica
   (ej. Roenav: Friesenfeld + Alkar, NRF NO).
 
+- Factura CFR/CIF (flete y/o seguro incluidos en el precio): en el CSV va el FOB =
+  valor factura - flete (- seguro si CIF); el flete/seguro se declaran aparte en caratula.
+  Si no hay importe de flete en los documentos, pedirlo (Complast/Tricon 555042, 15/12/2026).
+
 ## 2. Sufijos y subfijos
 
 - Sufijos/subfijos se pasan EN EL CHAT, nunca dentro del CSV.

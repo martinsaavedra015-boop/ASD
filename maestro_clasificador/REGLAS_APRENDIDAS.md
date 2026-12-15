@@ -110,6 +110,10 @@ error. "Revisa todo antes de enviarme": validar cada archivo antes de mandarlo.
   la conversion". 6116.10 (guantes): declarada PAR (08), estadistica UNIDAD (07)
   -> cant. estadistica = pares x 2 (item y subitems). Aplicado tambien a 6216.00.
 
+- Presupuesto KITAPP "PRENDASIAVALREF" (prendas de origen asiatico, valor
+  referencial): 6116.10 guantes de arquero -> "GUANTES DE PUNTO, RECUBIERTOS CON
+  PLASTICO O CAUCHO" (no LOS DEMAS). Cosbe BTB 200.01, Pakistan.
+
 ## 3. Identificadores de aduana
 
 Estan en `cache/identificadores_aprendidos.json` (versionado). Si el

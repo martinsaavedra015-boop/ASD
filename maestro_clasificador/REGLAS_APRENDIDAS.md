@@ -98,6 +98,8 @@ error. "Revisa todo antes de enviarme": validar cada archivo antes de mandarlo.
 - 6116.10 guantes de punto recubiertos (Cosbe BTB 200.01, guantes de arquero):
   subfijo por subitem PA01=Guantes (opciones KITAPP: PA00 ninguna, PA01 guantes,
   PA02 mitones, PA03 manoplas). 6216.00 probablemente igual (confirmar en KITAPP).
+  Luego PB = destinatario: PB01 hombres, PB02 mujeres, PB03 ninas o ninos, PB00
+  ninguna. Guantes adulto talles 8-11 -> PA01-PB01; junior talles 4-7 -> PA01-PB03.
 
 ## 3. Identificadores de aduana
 

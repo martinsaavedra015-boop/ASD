@@ -108,6 +108,11 @@ Rumania 066, Alemania 004, Colombia 480.
   + 15.000/dia estacionamiento + 15.000 bascula, redondeo a 100. + Sofia
   31.930 + red bancaria ~5.800. IVA 10 %. Si va a deposito sin camion en
   recinto, servicios varios ~2.200 (caso Farias real 611.830).
+- CDE dato real 14/12/2026 (Olier/Artany 26005IC04033426R, V.I. Gs 320.130.389 = USD 50.784,
+  26.720 kg, DEPOSITO A, camion TRIN PY): factura ANNP 002-001-0366692 Gs 1.665.569 IVA incl.
+  (gravado 1.514.154 + IVA 151.415). Almacenaje 0,45 % = 1.440.587 -> resto 73.567 (Sofia/red
+  37.666 + servicios ~35.900): NO se cobro el servicio por kg de camion. La formula con camion
+  (1.770.948) sobreestimo 6 %: si la carga va a DEPOSITO, estimar sin el (kg+tara) x 2,8.
 - ENC (Encarnacion): almacenaje 0,425 % tramo 50-100k; servicios t x 2.000
   + 20.000 acceso remolque + 20.000 bascula + 20.000/dia + 20.000
   estacionamiento remolque. Sin Sofia. IVA 10 %.

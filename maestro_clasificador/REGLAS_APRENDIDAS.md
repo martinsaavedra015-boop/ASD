@@ -119,6 +119,8 @@ error. "Revisa todo antes de enviarme": validar cada archivo antes de mandarlo.
   (NC01 seda, NC02 poliester, NC03 nylon, NC04 rayon, NC05 algodon, NC06 lana,
   NC07 pelo fino, NC08 lino, NC09 acetato, NC03 con plastico, NC00 ninguna):
   sin opcion caucho -> NC02 poliester (dorso textil tipico).
+  NB03 ninos (junior). ND = recubrimiento: ND01 caucho, ND02 cuero, ND00 ninguna
+  -> ND01 (palma latex). Completo: NA01-NB03-NC02-ND01.
 
 ## 3. Identificadores de aduana
 

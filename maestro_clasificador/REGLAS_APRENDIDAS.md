@@ -102,6 +102,8 @@ error. "Revisa todo antes de enviarme": validar cada archivo antes de mandarlo.
   ninguna. Guantes adulto talles 8-11 -> PA01-PB01; junior talles 4-7 -> PA01-PB03.
   Luego PC = recubrimiento: PC01 caucho, PC02 cuero, PC03 plastico, PC00 ninguna.
   Guantes de arquero (palma de latex = caucho) -> PA01-PB01-PC01.
+  Luego ZA = porcentaje del componente mayoritario en peso (valor). Los docs de
+  Cosbe no traen composicion: se estimo 60 (latex); pedir composicion al proveedor.
 
 ## 3. Identificadores de aduana
 

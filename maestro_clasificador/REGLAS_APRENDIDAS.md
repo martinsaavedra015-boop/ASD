@@ -60,6 +60,8 @@ error. "Revisa todo antes de enviarme": validar cada archivo antes de mandarlo.
 - Factura en GUARANIES (aunque traiga el equivalente en EUR/USD): el FOB se declara en
   guaranies, la divisa de la factura (JCDecaux 9000150062: PYG 6.598.026). TODO en guaranies:
   flete y seguro tambien convertidos a Gs con la cotizacion del dia.
+- CPT/CFR/CIF: SIEMPRE restar un flete (real o ESTIMADO) al FOB, aunque el flete real supere
+  el valor de la factura (JCDecaux CPT: flete estimado 20 % del CPT).
 
 ## 2. Sufijos y subfijos
 

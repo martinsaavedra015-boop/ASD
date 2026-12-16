@@ -124,6 +124,9 @@ error. "Revisa todo antes de enviarme": validar cada archivo antes de mandarlo.
   NB03 ninos (junior). ND = recubrimiento: ND01 caucho, ND02 cuero, ND00 ninguna
   -> ND01 (palma latex). Completo: NA01-NB03-NC02-ND01.
 
+- 3701.30.21 planchas de aluminio para CTP (Grafica Paraguaya / Lumila A713): ZA = placas
+  por caja (50), ZB = longitud en mm (745), ZC = anchura en mm (605).
+
 ## 3. Identificadores de aduana
 
 Estan en `cache/identificadores_aprendidos.json` (versionado). Si el

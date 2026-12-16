@@ -169,9 +169,10 @@ Rumania 066, Alemania 004, Colombia 480.
 - El usuario lo quiere SOLO para estimar.
 
 - Factura de flete del agente (ej. PLS): los GASTOS en columna EXENTA (gastos en
-  origen) van como AJUSTE A INCLUIR, no sumados al flete. Flete = solo fletes
-  (maritimo + terrestre). Gastos locales gravados NO van. (Cosbe BTB 200.01:
-  flete 630,00 + ajuste a incluir 300,00.)
+  origen) van como AJUSTE A INCLUIR, no sumados al flete. Flete = SOLO los fletes
+  de la columna EXENTA (maritimo + terrestre exento). Todo lo GRAVADO (flete
+  terrestre gravado, gastos locales) NO va. (Cosbe BTB 200.01: flete 590,62 +
+  ajuste a incluir 300,00.)
 
 ## 6. Planillas modelo (`plantillas/`)
 

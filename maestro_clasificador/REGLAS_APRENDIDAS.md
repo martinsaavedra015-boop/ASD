@@ -42,6 +42,8 @@ error. "Revisa todo antes de enviarme": validar cada archivo antes de mandarlo.
   Si la marca NO figura en ningun documento, se pone el PROVEEDOR
   (exportador/fabricante) como marca, nunca "SIN MARCA" (ej. Cosbe BTB 200.01
   -> SHEIKHAN SPORTS).
+  Un nombre de producto/grado (ej. "JADE CZ-328" en PET de Complast) NO es marca:
+  va en la descripcion y la marca es el proveedor (TRICON DRY CHEMICALS).
 - El NCM sale de lo que ES el producto, no de que permiso pide (avisar si el
   usuario lo cambia para evitar un permiso, ej. INTN).
 - Productos electricos (ej. aspiradora nasal electrica) se clasifican como

@@ -58,7 +58,8 @@ error. "Revisa todo antes de enviarme": validar cada archivo antes de mandarlo.
   Si no hay importe de flete en los documentos, pedirlo (Complast/Tricon 555042, 15/12/2026).
 
 - Factura en GUARANIES (aunque traiga el equivalente en EUR/USD): el FOB se declara en
-  guaranies, la divisa de la factura (JCDecaux 9000150062: PYG 6.598.026).
+  guaranies, la divisa de la factura (JCDecaux 9000150062: PYG 6.598.026). TODO en guaranies:
+  flete y seguro tambien convertidos a Gs con la cotizacion del dia.
 
 ## 2. Sufijos y subfijos
 

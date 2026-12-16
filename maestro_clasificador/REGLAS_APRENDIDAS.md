@@ -57,6 +57,9 @@ error. "Revisa todo antes de enviarme": validar cada archivo antes de mandarlo.
   valor factura - flete (- seguro si CIF); el flete/seguro se declaran aparte en caratula.
   Si no hay importe de flete en los documentos, pedirlo (Complast/Tricon 555042, 15/12/2026).
 
+- Factura en GUARANIES (aunque traiga el equivalente en EUR/USD): el FOB se declara en
+  guaranies, la divisa de la factura (JCDecaux 9000150062: PYG 6.598.026).
+
 ## 2. Sufijos y subfijos
 
 - Sufijos/subfijos se pasan EN EL CHAT, nunca dentro del CSV.

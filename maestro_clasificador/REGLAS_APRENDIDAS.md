@@ -160,6 +160,10 @@ Rumania 066, Alemania 004, Colombia 480.
   154.008 + bascula 140.007 = 1.274.065; + enlace Sofia 105.005 una vez. Total
   11.571.590 IVA incl. (vs 1.499.155 de tasa en el 40HC de Ambiental: la tasa
   varia por contenedor/tamano; usar ~1,27-1,93 M por contenedor segun tamano).
+- PUERTO SEGURO FLUVIAL datos reales 16/12/2026 Ambiental 1x40HC c/u: 64055 (IC04-19844C,
+  TRHU5669493) Gs 1.684.783; 63169 (IC04-19847F, CAAU5269326) Gs 1.793.229. Fijos por
+  contenedor manipuleo 140.007 + PBIP 154.008 + bascula 140.007 + Sofia 105.005 = 539.027;
+  la tasa import varia (1.145.756 / 1.254.202): parece ligada al valor de la carga.
 - CAACUPE-MI (puerto privado Asuncion), dato real 03/12/2026 (Complast 558360, 2 contenedores,
   50.564 kg, valor imponible Gs 377.321.274): tasa portuaria Gs 2.445.601 por contenedor IVA incl.
   (bascula, manipuleo, PBIP, EIR, cierre y periodo de contenedor en 0). Total 4.891.202; si el

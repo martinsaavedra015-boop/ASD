@@ -168,6 +168,11 @@ Rumania 066, Alemania 004, Colombia 480.
   liquidaciones 2026). "Canon + tasa" = 292.692 + tasa ANNP estimada.
 - El usuario lo quiere SOLO para estimar.
 
+- Factura de flete del agente (ej. PLS): los GASTOS en columna EXENTA (gastos en
+  origen) van como AJUSTE A INCLUIR, no sumados al flete. Flete = solo fletes
+  (maritimo + terrestre). Gastos locales gravados NO van. (Cosbe BTB 200.01:
+  flete 630,00 + ajuste a incluir 300,00.)
+
 ## 6. Planillas modelo (`plantillas/`)
 
 - Excel del usuario se cerro ("encontro un problema") con xlsx grabados por openpyxl y por

@@ -62,6 +62,9 @@ error. "Revisa todo antes de enviarme": validar cada archivo antes de mandarlo.
   flete y seguro tambien convertidos a Gs con la cotizacion del dia.
 - CPT/CFR/CIF: SIEMPRE restar un flete (real o ESTIMADO) al FOB, aunque el flete real supere
   el valor de la factura (JCDecaux CPT: flete estimado 20 % del CPT).
+  - EXCEPCION confirmada (JCDecaux 9000149931, reposicion sin valor comercial, "value for customs
+    only"): el usuario indico declarar FOB = VALOR TOTAL DE LA FACTURA, FLETE = el de la GUIA
+    (weight charge convertido a la cotizacion del dia) y SEGURO = 1 % del FOB.
 
 ## 2. Sufijos y subfijos
 

@@ -166,6 +166,10 @@ Rumania 066, Alemania 004, Colombia 480.
   estacionamiento remolque. Sin Sofia. IVA 10 %.
 - AERO (DINAC): 1,3 % del valor imponible primeros 10 dias + USD 1/m3;
   IVA 10 % sobre tasa + comision CDAP 19.299 sin IVA (calibrado Atenas 231.116).
+  Dato real 17/12/2026 JCDecaux 26002IC04034561P (VI 7.046.510, 1 bulto 295 kg / 518 kg cobrables,
+  DINAC C3): TASA IMPORTACION 97.950 (1,39 % VI) + SERVICIOS VARIOS 236.669 (~Gs 800/kg bruto)
+  + IVA 33.462 + CDAP 19.035 = Gs 387.116. Carga pesada: sumar SERVICIOS VARIOS por kg
+  (la formula 1,3 % + USD 1/m3 subestimo: 141.485).
 - PUERTO SEGURO FLUVIAL (Villeta), dato real 02/12/2026 (Ambiental 19111M, 1x40HC):
   tasa import fluvial FCL 1.499.155 + manipuleo 139.871 + PBIP 153.859 + bascula
   139.871 + enlace Sofia 104.904 = Gs 2.037.660 IVA incluido (cotiz. 6.357,79).

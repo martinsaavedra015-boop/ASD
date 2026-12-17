@@ -178,6 +178,10 @@ Rumania 066, Alemania 004, Colombia 480.
   TRHU5669493) Gs 1.684.783; 63169 (IC04-19847F, CAAU5269326) Gs 1.793.229. Fijos por
   contenedor manipuleo 140.007 + PBIP 154.008 + bascula 140.007 + Sofia 105.005 = 539.027;
   la tasa import varia (1.145.756 / 1.254.202): parece ligada al valor de la carga.
+- PUERTO SEGURO TERRESTRE (Solucion Logistica, Mariano R. Alonso), dato real 17/12/2026 (Cosbe BTB200-01,
+  BL FSA-0182695, LCL a deposito): T.P. import LCL 1.732.500 + gate out 660.000 + bascula 75.000 +
+  desconsolidacion a deposito 866.250 + estibas en deposito 791.250 = Gs 4.125.000 IVA incl.
+  Fotocopias AEA sucursal Pto. Seguro Terrestre: Gs 42.000 (84 copias x 500).
 - CAACUPE-MI (puerto privado Asuncion), dato real 03/12/2026 (Complast 558360, 2 contenedores,
   50.564 kg, valor imponible Gs 377.321.274): tasa portuaria Gs 2.445.601 por contenedor IVA incl.
   (bascula, manipuleo, PBIP, EIR, cierre y periodo de contenedor en 0). Total 4.891.202; si el

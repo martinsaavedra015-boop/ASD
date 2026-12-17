@@ -20,6 +20,9 @@ error. "Revisa todo antes de enviarme": validar cada archivo antes de mandarlo.
 - EXCEPCION: si la autorizacion DINAVISA NO esta agrupada por partida, un item
   por cada linea de la DINAVISA. NUNCA ponerlas como subitems ("no puede ser
   sub item").
+  PERO: si las lineas DINAVISA son de la MISMA partida y el MISMO registro (ej. Agubaby D26015,
+  DINAVISA 5217216: 4 talles de panales 9619.00.00.100, registro 004707-01-DM), el usuario
+  pidio UN ITEM con SUBITEMS (uno por linea/talle).
 - Tipo de item: N normal; **M materia prima** (programas de produccion /
   maquila, ej. Dulce Hogar PPA 9920); G cuando corresponda.
 - Materia prima: UN item por cada solicitud de liberacion de MP. Flete y

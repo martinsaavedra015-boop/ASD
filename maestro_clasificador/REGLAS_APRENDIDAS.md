@@ -189,6 +189,10 @@ Rumania 066, Alemania 004, Colombia 480.
   BL FSA-0182695, LCL a deposito): T.P. import LCL 1.732.500 + gate out 660.000 + bascula 75.000 +
   desconsolidacion a deposito 866.250 + estibas en deposito 791.250 = Gs 4.125.000 IVA incl.
   Fotocopias AEA sucursal Pto. Seguro Terrestre: Gs 42.000 (84 copias x 500).
+- PUERTO SEGURO FLUVIAL, datos reales 17/12/2026 (cotiz. 6.278,11): tarifas FIJAS EN USD (IVA incl.):
+  tasa import FCL USD 132,00 (Gs 828.711) + manipuleo USD 22,00 (138.118) + PBIP USD 24,20 (151.930)
+  + bascula/VGM USD 22,00 (138.118) POR CONTENEDOR + enlace Sofia USD 16,50 (103.589) POR DESPACHO.
+  1 cont (Nilcos LMZ UETU6906123, PSF 0092560) = Gs 1.360.466; 3 cont (Nilcos PSF 0092568) = 3.874.220.
 - CAACUPE-MI (puerto privado Asuncion), dato real 03/12/2026 (Complast 558360, 2 contenedores,
   50.564 kg, valor imponible Gs 377.321.274): tasa portuaria Gs 2.445.601 por contenedor IVA incl.
   (bascula, manipuleo, PBIP, EIR, cierre y periodo de contenedor en 0). Total 4.891.202; si el

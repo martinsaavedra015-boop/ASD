@@ -285,3 +285,8 @@ NCM, cantidades, origen, acuerdo, marca, sufijos, documentos a presentar
 - 7306.30: KITAPP RECHAZA 7306.30.00.000J ("la posicion arancelaria no es correcta", Atenas/Elecon
   928379, 18/12/2026). El arancel del cache (2022) esta desactualizado en esta partida: usar
   7306.30.90.000X (descripcion "LOS DEMAS"). Electroductos de acero galvanizado -> 7306.30.90.
+
+- FLETE TERRESTRE CON CRT (confirmado 18/12/2026, Olier Solar OL2026.3CDE / Toro OL2026.3CDE-TB):
+  se declara el flete y el seguro del CRT (campo 15, gastos a pagar por el destinatario),
+  convertidos a la moneda de la factura con la cotizacion del dia. NO se usa la factura de
+  flete local (ej. TRINSA 001-004-0000046, parte exenta) cuando hay CRT con flete.

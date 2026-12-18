@@ -270,3 +270,7 @@ NCM, cantidades, origen, acuerdo, marca, sufijos, documentos a presentar
 - 9019.10.00 spas/jacuzzis/swim spa (Mileto Hot Spring/Endless Pools): presupuesto PRODDIVERSOS
   del item -> "EXCLUSIVAMENTE BANHERAS DE HIDROMASAJE" (opciones KITAPP: estimuladores sexuales /
   hidro masajeadora de pies / banheras de hidromasaje / los demas).
+- 3926.90.90 subfijo por subitem NA = material: NA01 polietileno, NA02 polipropileno, NA03 PVC,
+  NA04 silicona, NA05 acrilicos, NA06 fluorados, NA07 poliamidas, NA08 poliester, NA09
+  policarbonato, NA00 ninguna. Mileto: escalones spa NA01 (polimero rigido, resina no confirmada;
+  HDPE/PP es lo habitual), carteles y kits de muestras (materiales mixtos/no informados) NA00.

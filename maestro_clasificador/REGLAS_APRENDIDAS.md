@@ -279,3 +279,6 @@ NCM, cantidades, origen, acuerdo, marca, sufijos, documentos a presentar
   HDPE/PP es lo habitual), carteles y kits de muestras (materiales mixtos/no informados) NA00.
 - Mercaderia a USD 0 en factura declarada con valor referencial (spa Envoy, promocionales,
   folletos): agregar al final de la descripcion "MERCADERIA SIN VALOR COMERCIAL" (usuario 18/12/2026).
+- 7306.30: KITAPP RECHAZA 7306.30.00.000J ("la posicion arancelaria no es correcta", Atenas/Elecon
+  928379, 18/12/2026). El arancel del cache (2022) esta desactualizado en esta partida: usar
+  7306.30.90.000X (descripcion "LOS DEMAS"). Electroductos de acero galvanizado -> 7306.30.90.

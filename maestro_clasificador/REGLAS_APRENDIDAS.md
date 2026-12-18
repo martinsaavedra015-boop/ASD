@@ -274,3 +274,5 @@ NCM, cantidades, origen, acuerdo, marca, sufijos, documentos a presentar
   NA04 silicona, NA05 acrilicos, NA06 fluorados, NA07 poliamidas, NA08 poliester, NA09
   policarbonato, NA00 ninguna. Mileto: escalones spa NA01 (polimero rigido, resina no confirmada;
   HDPE/PP es lo habitual), carteles y kits de muestras (materiales mixtos/no informados) NA00.
+- Mercaderia a USD 0 en factura declarada con valor referencial (spa Envoy, promocionales,
+  folletos): agregar al final de la descripcion "MERCADERIA SIN VALOR COMERCIAL" (usuario 18/12/2026).

@@ -260,5 +260,9 @@ NCM, cantidades, origen, acuerdo, marca, sufijos, documentos a presentar
 - Mercaderia PRINCIPAL a USD 0 en factura (ej. spa ENVOY "showroom support"):
   SI estimar valor referencial = MSRP x relacion precio factura/MSRP de modelos
   de la misma factura; explicar en NOTAS (corregido por el usuario 14/12/2026).
-- Accesorios a USD 0 (cubiertas/covers, material promocional): NO agregar valor
-  referencial; van dentro de la descripcion del spa/item principal.
+- Cubiertas (covers) a USD 0: sin valor, dentro de la descripcion del spa.
+- ACTUALIZADO 18/12/2026 (Mileto INV2059404, usuario): MATERIAL PROMOCIONAL (logo, carteles,
+  kits de muestras) y FOLLETOS a USD 0 SI se DESGLOSAN como subitems/items propios con valor
+  referencial USD 50 POR ARTICULO (linea de factura), cada uno en su NCM (logo espuma 3926.40.00,
+  carteles/kits 3926.90.90, folletos 4911.10.90). Spa a USD 0 (Envoy): valor indicado por el
+  usuario USD 4.930,00 (no el calculo MSRP).

@@ -23,9 +23,12 @@ error. "Revisa todo antes de enviarme": validar cada archivo antes de mandarlo.
   PERO: si las lineas DINAVISA son de la MISMA partida y el MISMO registro (ej. Agubaby D26015,
   DINAVISA 5217216: 4 talles de panales 9619.00.00.100, registro 004707-01-DM), el usuario
   pidio UN ITEM con SUBITEMS (uno por linea/talle).
-  Confirmado 18/12/2026 en Bilal BTI2026000000169 (DINAVISA 5217113, 5 autorizaciones -001..-005,
-  mismo registro HCNSO-005695-01): "ese debes agrupar" -> 1 item 3401.11.90 con 5 subitems,
-  AUNQUE la DINAVISA tenga una autorizacion por linea.
+  CORREGIDO 18/12/2026 (Bilal BTI2026000000169): si la DINAVISA y/o la LPI MIC traen UNA
+  AUTORIZACION POR LINEA (DNV5217113-001..-005, MIC5226048-001..-005) -> UN ITEM POR LINEA
+  ("ahi esta por item... habia sido"), cada item con SU autorizacion:
+  item n -> AUTODINAVISA=DNV5217113-00n2026 / AUTORIZALPIDOMI=MIC5226048-00n2026.
+  Solo se agrupa en 1 item con subitems cuando hay UNA sola autorizacion para todas las lineas
+  (ej. Agubaby D26015).
 - Tipo de item: N normal; **M materia prima** (programas de produccion /
   maquila, ej. Dulce Hogar PPA 9920); G cuando corresponda.
 - Materia prima: UN item por cada solicitud de liberacion de MP. Flete y

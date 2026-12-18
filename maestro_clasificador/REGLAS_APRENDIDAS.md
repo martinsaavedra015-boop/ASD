@@ -266,3 +266,7 @@ NCM, cantidades, origen, acuerdo, marca, sufijos, documentos a presentar
   referencial USD 50 POR ARTICULO (linea de factura), cada uno en su NCM (logo espuma 3926.40.00,
   carteles/kits 3926.90.90, folletos 4911.10.90). Spa a USD 0 (Envoy): valor indicado por el
   usuario USD 4.930,00 (no el calculo MSRP).
+
+- 9019.10.00 spas/jacuzzis/swim spa (Mileto Hot Spring/Endless Pools): presupuesto PRODDIVERSOS
+  del item -> "EXCLUSIVAMENTE BANHERAS DE HIDROMASAJE" (opciones KITAPP: estimuladores sexuales /
+  hidro masajeadora de pies / banheras de hidromasaje / los demas).

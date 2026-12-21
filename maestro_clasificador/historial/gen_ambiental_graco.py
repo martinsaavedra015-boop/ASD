@@ -28,7 +28,7 @@ R=[("6561409135","2173669","COCHE DE BEBE STROLLER MODES PRAMETTE REDMOND 6DS03R
 for r in R: assert round(r[3]*r[4],2)==r[5], r
 assert round(sum(r[5] for r in R if r[0]=="6561409135"),2)==52902.98
 assert round(sum(r[5] for r in R if r[0]=="6561409136"),2)==8613.04
-FOB=round(sum(r[5] for r in R),2); LBS=sum(r[6] for r in R); BRUTO=4511.0; NETO_F=0.85
+FOB=round(sum(r[5] for r in R),2); LBS=sum(r[6] for r in R); BRUTO=4551.0; NETO_F=0.85
 G={}
 for r in R: G[r[7]]=G.get(r[7],0)+r[6]
 pb={k:round(BRUTO*v/LBS,2) for k,v in G.items()}
@@ -41,7 +41,7 @@ for f in filas:
     if f.get("A")=="N" and f["B"].startswith("9403.20.90") and not f["D"].startswith("LOS DEMAS"): f["D"]="LOS DEMAS "+f["D"]
 notas=[f"OPERACION: NEWELL BRANDS DISTRIBUTION LLC (Atlanta GA / Victorville CA) a AMBIENTAL S.A. (RUC 80017147-0). Facturas 6561409135 (USD 52.902,98, 16 lineas) y 6561409136 (USD 8.613,04, 4 lineas) del 28/08/2026, PO JULIO GRACO, sales order 1055866795, shipment 45481463. FOB Origin Collect (EXW Victorville segun HBL), pago NET 60 dias (vence 27/10/2026) -> A CREDITO. Total FOB USD {FOB:,.2f}. Marca GRACO, origen China 720, procedencia USA 400.",
 "HBL MIAS00406871 (EMO TRANS / EM Lines, MAERSK OLYMPIC 636S, Long Beach -> Asuncion, embarque 04/09/2026, freight collect, EXW): 1x40HC GCXU5801983 precinto 002458, 355 cartones, 4.511 kg, 67,054 m3. OJO: facturas y BOL dicen contenedor GCZU5801983 (HBL: GCXU5801983) - verificar.",
-"PESOS: lista de empaque en LIBRAS por linea (total 9.937 lb; BOL 9.947 lb). Bruto por NCM prorrateado por libras sobre 4.511 kg del HBL. NETO ESTIMADO 85 % del bruto (no hay neto en los documentos).",
+"PESOS: lista de empaque en LIBRAS por linea (total 9.937 lb; BOL 9.947 lb). Bruto por NCM prorrateado por libras sobre 4.551 kg del REGISTRO de entrada (HBL 4.511; KITAPP marco diferencia 40 kg). NETO ESTIMADO 85 % del bruto (no hay neto en los documentos).",
 "FLETE: factura Masterline 001-001-0017124 (21/12/2026): flete maritimo/fluvial EXENTO USD 4.600,00 -> FLETE. Factura 001-001-0017123: gastos EXW en origen EXENTO USD 1.500,00 -> AJUSTE A INCLUIR; gastos locales destino USD 600 gravado NO va. SEGURO: sin poliza -> 1 % FOB.",
 "CLASIFICACION: coches y sistemas de viaje (coche + silla de auto, caracter esencial coche, RGI 3b) 8715.00.00; sillas de auto y elevadores booster 9401.20.00; columpio/mecedora SmartSense (asiento con relleno, armazon metalico) 9401.71.00 confianza MEDIA; moises/bassinet SmartSense (mueble de metal, los demas) 9403.20.90.000B confianza MEDIA (KITAPP: 9403.20.10 cocinas, 9403.20.90 los demas)."]+nt
 nom="ORDEN_NOTAS_AMBIENTAL_NEWELL_GRACO_6561409135_136"

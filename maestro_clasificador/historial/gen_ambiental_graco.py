@@ -3,7 +3,7 @@ sys.path.insert(0, "/home/user/ASD/maestro_clasificador/src")
 from procesar_factura import procesar_factura
 from generar_salida import generar_orden_notas, generar_csv
 from orden_builder import formato_decimal as fd
-STR="8715.00.00"; CS="9401.20.00"; SWG="9401.71.00"; BAS="9403.20.00"
+STR="8715.00.00"; CS="9401.20.00"; SWG="9401.71.00"; BAS="9403.20.90.000B"
 # (factura, codigo, desc, qty, unit, total, lbs, ncm)
 R=[("6561409135","2173669","COCHE DE BEBE STROLLER MODES PRAMETTE REDMOND 6DS03RMD",6,175.92,1055.52,147,STR),
 ("6561409135","2113923","SISTEMA DE VIAJE COCHE CON SILLA PARA AUTO TS SR35 LT LX MODES ELEMENT LX LINO 7DN01LNO",20,208.69,4173.80,792,STR),
@@ -37,11 +37,13 @@ pn={k:round(v*NETO_F,2) for k,v in pb.items()}
 print(FOB,LBS,pb,pn,sum(pn.values()))
 ls=[dict(codigo_ncm=r[7],descripcion_factura=f"{r[2]} COD {r[1]} FACT {r[0]}",cantidad=r[3],fob=r[5],unidad_texto_factura="UNIDAD",pais_origen="720",pais_procedencia="400",nombre_marca="GRACO",peso_bruto=fd(pb[r[7]]),peso_neto=fd(pn[r[7]])) for r in R]
 filas,nt=procesar_factura(ls,acuerdo="SIN ACUERDO")
+for f in filas:
+    if f.get("A")=="N" and f["B"].startswith("9403.20.90") and not f["D"].startswith("LOS DEMAS"): f["D"]="LOS DEMAS "+f["D"]
 notas=[f"OPERACION: NEWELL BRANDS DISTRIBUTION LLC (Atlanta GA / Victorville CA) a AMBIENTAL S.A. (RUC 80017147-0). Facturas 6561409135 (USD 52.902,98, 16 lineas) y 6561409136 (USD 8.613,04, 4 lineas) del 28/08/2026, PO JULIO GRACO, sales order 1055866795, shipment 45481463. FOB Origin Collect (EXW Victorville segun HBL), pago NET 60 dias (vence 27/10/2026) -> A CREDITO. Total FOB USD {FOB:,.2f}. Marca GRACO, origen China 720, procedencia USA 400.",
 "HBL MIAS00406871 (EMO TRANS / EM Lines, MAERSK OLYMPIC 636S, Long Beach -> Asuncion, embarque 04/09/2026, freight collect, EXW): 1x40HC GCXU5801983 precinto 002458, 355 cartones, 4.511 kg, 67,054 m3. OJO: facturas y BOL dicen contenedor GCZU5801983 (HBL: GCXU5801983) - verificar.",
 "PESOS: lista de empaque en LIBRAS por linea (total 9.937 lb; BOL 9.947 lb). Bruto por NCM prorrateado por libras sobre 4.511 kg del HBL. NETO ESTIMADO 85 % del bruto (no hay neto en los documentos).",
 "FLETE: factura Masterline 001-001-0017124 (21/12/2026): flete maritimo/fluvial EXENTO USD 4.600,00 -> FLETE. Factura 001-001-0017123: gastos EXW en origen EXENTO USD 1.500,00 -> AJUSTE A INCLUIR; gastos locales destino USD 600 gravado NO va. SEGURO: sin poliza -> 1 % FOB.",
-"CLASIFICACION: coches y sistemas de viaje (coche + silla de auto, caracter esencial coche, RGI 3b) 8715.00.00; sillas de auto y elevadores booster 9401.20.00; columpio/mecedora SmartSense (asiento con relleno, armazon metalico) 9401.71.00 confianza MEDIA; moises/bassinet SmartSense (mueble de metal) 9403.20.00 confianza MEDIA."]+nt
+"CLASIFICACION: coches y sistemas de viaje (coche + silla de auto, caracter esencial coche, RGI 3b) 8715.00.00; sillas de auto y elevadores booster 9401.20.00; columpio/mecedora SmartSense (asiento con relleno, armazon metalico) 9401.71.00 confianza MEDIA; moises/bassinet SmartSense (mueble de metal, los demas) 9403.20.90.000B confianza MEDIA (KITAPP: 9403.20.10 cocinas, 9403.20.90 los demas)."]+nt
 nom="ORDEN_NOTAS_AMBIENTAL_NEWELL_GRACO_6561409135_136"
 os.chdir("/home/user/ASD/maestro_clasificador/salidas")
 print(generar_orden_notas(filas,notas,nom+".xlsx")); print(generar_csv(filas,nom+".csv"))

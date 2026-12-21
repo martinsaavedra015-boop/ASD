@@ -290,3 +290,7 @@ NCM, cantidades, origen, acuerdo, marca, sufijos, documentos a presentar
   se declara el flete y el seguro del CRT (campo 15, gastos a pagar por el destinatario),
   convertidos a la moneda de la factura con la cotizacion del dia. NO se usa la factura de
   flete local (ej. TRINSA 001-004-0000046, parte exenta) cuando hay CRT con flete.
+- TERPORT VILLETA, dato real 18/12/2026 (Nilcos, despacho 7875J, 1x40 FULL MRSU9470399, factura
+  002-011-0018212, cotiz. 6.380): tasas portuarias PORCENTUAL 40 import USD 175,82 + enlace Sofia
+  USD 16,50 + PBIP/ISPS USD 24,20 + VGM USD 22,00 = USD 238,52 (IVA incl.) = Gs 1.521.758.
+  Fotocopias FJE (Villeta) 001-001-0043011: Gs 58.000 (116 copias x 500).

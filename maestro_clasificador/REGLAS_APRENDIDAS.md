@@ -60,7 +60,9 @@ error. "Revisa todo antes de enviarme": validar cada archivo antes de mandarlo.
 - Facturas comerciales mandan sobre el despacho provisorio (origen por
   linea, incoterm, fecha).
 - Un despacho "unificado" lleva SOLO las facturas que el usuario indica
-  (ej. Roenav: Friesenfeld + Alkar, NRF NO).
+  (ej. Roenav: Friesenfeld + Alkar, NRF NO). ACTUALIZADO 21/12/2026: Friesenfeld finalmente
+  vino SOLO (no se unifico) -> ORDEN_NOTAS_ROENAV_FRIESENFELD_SOLO (sus 23 items del unificado);
+  flete agente = maritimo + terrestre exento (342,56), seguro 55.
 
 - Factura CFR/CIF (flete y/o seguro incluidos en el precio): en el CSV va el FOB =
   valor factura - flete (- seguro si CIF); el flete/seguro se declaran aparte en caratula.

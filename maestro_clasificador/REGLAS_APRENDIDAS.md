@@ -296,4 +296,5 @@ NCM, cantidades, origen, acuerdo, marca, sufijos, documentos a presentar
   Fotocopias FJE (Villeta) 001-001-0043011: Gs 58.000 (116 copias x 500).
 - 4810.29.90 subfijo PA (presentacion): PA01 bobinas, PA02 hojas, PA03 tiras, PA00 ninguna.
   Papel/carton "ENRESMADO" (en resmas, hojas con ancho x largo) = PA02 EN HOJAS
-  (Grafica Paraguaya / Papirus 186-26, ambos subitems).
+  (Grafica Paraguaya / Papirus 186-26, ambos subitems). Luego pide ZA = GRAMAJE en g/m2:
+  valor numerico del gramaje de la factura (Vitaplus 295 GRM -> ZA=295).

@@ -10,10 +10,15 @@ for r in rows:
 fr=[it for it in items if it[0][14]=="FRIESENFELD"]
 L="ABCDEFGHIJKLMNO"
 filas=[dict(zip(L,(r+[""]*15)[:15])) for it in fr for r in it]
+# ajuste bruto al BL SGUYMVD089665 (292 kg): restar diferencia al item de mayor bruto
+its=[f for f in filas if f["A"]=="N"]; tot=sum(float(f["I"].replace(",",".")) for f in its)
+mx=max(its,key=lambda f: float(f["I"].replace(",",".")))
+mx["I"]=f"{float(mx['I'].replace(',','.'))-(round(tot,2)-292):.2f}".replace(".",",")
 num=lambda s: float(s.replace(",","."))
-fob=sum(num(it[0][5]) for it in fr); pb=sum(num(it[0][8]) for it in fr); pn=sum(num(it[0][12]) for it in fr)
+fob=sum(num(it[0][5]) for it in fr); pb=sum(num(f["I"]) for f in filas if f["A"]=="N"); pn=sum(num(it[0][12]) for it in fr)
 print(len(fr),"items", round(fob,2), round(pb,2), round(pn,2))
-notas=[f"OPERACION: ROENAV - factura FRIESENFELD SOLA (el despacho unificado Friesenfeld + Alkar NO se hizo; Alkar va aparte). Items y NCM tomados del ORDEN unificado ya entregado (ROENAV_UNIFICADO_FRIESENFELD_ALKAR). {len(fr)} items, FOB USD {fob:.2f}, bruto {pb:.2f} / neto {pn:.2f} kg (pesos del prorrateo del unificado: VERIFICAR contra el registro).",
+notas=[f"OPERACION: ROENAV - factura FRIESENFELD SOLA (el despacho unificado Friesenfeld + Alkar NO se hizo; Alkar va aparte). Items y NCM tomados del ORDEN unificado ya entregado (ROENAV_UNIFICADO_FRIESENFELD_ALKAR). {len(fr)} items, FOB USD {fob:.2f}, bruto {pb:.2f} / neto {pn:.2f} kg (pesos del prorrateo del unificado; bruto ajustado a 292 kg del BL).",
+"BL SGUYMVD089665 (Jauser, 31/10/2026, ANDROUSA 371S, Hamburg -> Montevideo -> Asuncion, maritimo-terrestre, freight collect): 2 pallets, 292 kg, 2,611 m3, marcas IMPORT ROENAV S.A. 108826 No. 1/2 y 2/2, automotive charge air hose, NCM 391739 400932 841480 401699 842129.",
 "FLETE: factura ROENAV / agente 001-001-0054264 (18/12/2026, USD, cambio 6.280,92, carpeta PY83984, guia SGUYMVD089665, Hamburg -> Montevideo, maritimo-terrestre, FOB, 2,61 unidades): flete maritimo 234,90 + flete terrestre EXENTO 107,66 = FLETE A DECLARAR USD 342,56. Flete terrestre gravado 35,89 NO va. SEGURO USD 55,00 (factura del agente).",
 "Factura 001-001-0054265 Gs 1.100.000 'Servicio integral de gestion portuaria y almacenaje' (gasto local, no va al valor)."]
 nom="ORDEN_NOTAS_ROENAV_FRIESENFELD_SOLO"

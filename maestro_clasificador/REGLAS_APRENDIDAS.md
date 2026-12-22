@@ -14,6 +14,9 @@ error. "Revisa todo antes de enviarme": validar cada archivo antes de mandarlo.
 - Pesos bruto y neto SIEMPRE cargados; si no vienen por item, prorratear.
   La suma de brutos debe ser EXACTA al bruto de la guia/BL (el sistema
   rechaza "peso bultos 759 <> items 759,73"). Bruto nunca menor que neto.
+  Si el bruto de la guia/CRT tiene 3 decimales (ej. 12.225,937), la suma de items debe dar esos 3
+  decimales: poner el ajuste con 3 decimales en el item mayor (ej. 8260,337); KITAPP rechazo
+  "BULTOS 12.225,937 ES DIFERENTE AL TOTAL DECLARADO EN LOS ITEM 12.225,94" (Atenas 597, 22/12/2026).
 - Un item por NCM (no separar por factura ni por certificado). Varios
   certificados/facturas en el mismo item: `CERTIFICADORIGEN=A / B / C`.
   Facturas "entre barras": `4493/4494/4495`.

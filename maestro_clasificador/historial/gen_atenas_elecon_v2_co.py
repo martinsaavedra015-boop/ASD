@@ -21,6 +21,10 @@ c30=list(cab); c30[1]="7306.30.90.000X"; c30[3]=f"LOS DEMAS EN {q30} UNIDAD {s30
 c30[5]=fd(fob30); c30[6]=c30[7]=str(q30); c30[8]=fd(br30); c30[12]=fd(ne30)
 c90=list(cab); c90[1]="7306.90.90.000G"; c90[3]=f"LOS DEMAS EN {q90} UNIDAD DETALLADO EN SUBITEM"
 c90[5]=fd(fob90); c90[6]=c90[7]=str(q90); c90[8]=fd(br90); c90[12]=fd(ne90)
+# bruto total EXACTO = CRT 12.225,937 (3 decimales; KITAPP rechazo 12.225,94 vs bultos 12.225,937)
+BRUTO_CRT=12225.937
+otros=sum(F(r[8]) for r in rows if r[0]=="N" and not r[1].startswith("7306"))
+br90=round(BRUTO_CRT-otros-br30,3); c90[8]=f"{br90:.3f}".replace(".",",")
 new=rows[:i0]+[c30]+[c90]+s90+rows[i1:]
 filas=[dict(zip("ABCDEFGHIJKLMNO",r)) for r in new]
 notas=[r[1] for r in openpyxl.load_workbook(base+".xlsx").worksheets[1].iter_rows(min_row=2,values_only=True) if r[1]]

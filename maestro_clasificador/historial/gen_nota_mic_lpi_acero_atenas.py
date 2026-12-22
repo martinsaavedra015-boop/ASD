@@ -23,11 +23,15 @@ P("De nuestra consideración.",sp=12)
 p=P(al=WD_ALIGN_PARAGRAPH.JUSTIFY,ind=Cm(1.5),sp=6)
 p.add_run("Tengo el agrado de dirigirme a Ud., con la intención de solicitar por donde corresponda la ")
 p.add_run("LICENCIA").bold=True
-p.add_run(" PREVIA de importación para la firma ATENAS ENERGIA S.A. para el desaduanamiento de 82 unidades "
-          "de tubos de acero (electroductos), amparado por la factura comercial Nro: ")
+p.add_run(" PREVIA de importación de productos siderúrgicos, conforme a la Resolución MIC N° 892/2011, "
+          "para la firma ATENAS ENERGIA S.A. (RUC 80040465-3), para el desaduanamiento de 82 unidades de tubos "
+          "de acero galvanizado soldados (electroductos NBR 5597 de 2 1/2\"), NCM 7306.30.90, de origen Brasil, "
+          "con un peso neto de 1.388,10 kg y un valor FOB de USD 3.495,66, amparado por la factura comercial Nro: ")
 p.add_run("928379").bold=True
 p.add_run(", ingresados ante la Administración de Aduana de ")
 p.add_run("PUERTOS Y ESTIBAJES").bold=True
+p.add_run(", tramitada mediante la Solicitud VUI N° ")
+p.add_run("26VUISOL0114245T").bold=True
 p.add_run(".")
 p=P(al=WD_ALIGN_PARAGRAPH.JUSTIFY,ind=Cm(1.5),sp=0)
 p.add_run("Sin otro particular, hago propicia la ocasión para saludarlo muy atentamente con el respeto que Ud., se merece.")

@@ -262,7 +262,9 @@ Rumania 066, Alemania 004, Colombia 480.
   COMERCIO / E. S. D. / De nuestra consideracion. / UN parrafo: "Tengo el agrado de dirigirme a Ud., con
   la intencion de solicitar por donde corresponda la LICENCIA PREVIA de importacion para la firma
   <IMPORTADOR> para el desaduanamiento de <N> unidades de <mercaderia>, amparado por la factura comercial
-  Nro: <factura>, ingresados ante la Administracion de Aduana de <ADUANA>." / saludo / firma SOLO del
+  Nro: <factura>, ingresados ante la Administracion de Aduana de <ADUANA>, tramitada mediante la
+  Solicitud VUI N° <nro>." (+ citar Res. MIC 892/2011, RUC, NCM, origen, kg neto y FOB dentro del
+  mismo parrafo) / saludo / firma SOLO del
   importador. SIN tablas, SIN adjuntos, SIN despachante, SIN "automatica". Generador:
   historial/gen_nota_mic_lpi_acero_atenas.py.
 - `AUTOLPIACERO=` lleva el NUMERO DE SOLICITUD VUI de siderurgicos (formato 26VUISOLxxxxxxxX, ej.

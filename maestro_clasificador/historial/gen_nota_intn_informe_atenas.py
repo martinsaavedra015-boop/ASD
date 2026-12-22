@@ -21,8 +21,8 @@ P("ATENAS ENERGIA S.A., RUC 80040465-3, por intermedio de su Despachante de Adua
   "Informe Técnico correspondiente a la siguiente mercadería, requerido para la Licencia Automática Previa "
   "de Importación de Productos Siderúrgicos (Resolución MIC N° 892/2011):",al=J,sp=12)
 t=d.add_table(rows=2,cols=4); t.style="Table Grid"
-for i,(h,v) in enumerate([("Mercadería","Electroductos – tubos de acero galvanizado con rosca NPT"),
-                          ("NCM","7306.30.90"),("Cantidad","1.776 unidades"),("Peso neto","9.255,08 kg")]):
+for i,(h,v) in enumerate([("Mercadería","Electroductos – tubos de acero galvanizado NBR 5597 2 1/2 pulg con rosca NPT"),
+                          ("NCM","7306.30.90"),("Cantidad","82 unidades"),("Peso neto","1.388,10 kg")]):
     t.rows[0].cells[i].text=h; t.rows[0].cells[i].paragraphs[0].runs[0].bold=True
     t.rows[1].cells[i].text=v
     for r in t.rows: r.cells[i].paragraphs[0].alignment=WD_ALIGN_PARAGRAPH.CENTER

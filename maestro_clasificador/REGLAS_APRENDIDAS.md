@@ -304,6 +304,10 @@ NCM, cantidades, origen, acuerdo, marca, sufijos, documentos a presentar
 - 7306.30: KITAPP RECHAZA 7306.30.00.000J ("la posicion arancelaria no es correcta", Atenas/Elecon
   928379, 18/12/2026). El arancel del cache (2022) esta desactualizado en esta partida: usar
   7306.30.90.000X (descripcion "LOS DEMAS"). Electroductos de acero galvanizado -> 7306.30.90.
+  ACTUALIZADO 22/12/2026: el usuario pidio armar el despacho SEGUN EL CERTIFICADO DE ORIGEN (Elecon CO
+  BR082A18260302208600): electroducto 2 1/2 (COD 19410) 7306.30.90.000X; 1/2 a 2 pulg 7306.90.90.000G
+  (ORDEN_NOTAS_ATENAS_ELECON_928379_V2_CO). Si el CO trae otra NCM que la nuestra, preguntar/advertir;
+  la LPI acero (Res. 892/2011) queda solo para lo que vaya en 7306.30 / 7306.61.
 
 - FLETE TERRESTRE CON CRT (confirmado 18/12/2026, Olier Solar OL2026.3CDE / Toro OL2026.3CDE-TB):
   se declara el flete y el seguro del CRT (campo 15, gastos a pagar por el destinatario),

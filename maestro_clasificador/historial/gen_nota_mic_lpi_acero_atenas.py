@@ -4,15 +4,9 @@ from docx.shared import Pt, Cm
 from docx.enum.text import WD_ALIGN_PARAGRAPH
 import subprocess, os
 OUT="/home/user/ASD/maestro_clasificador/salidas/ATENAS_ELECON_928379/NOTA MIC LPI ACERO ATENAS 928379.docx"
-sub=[("ELECTRODUCTO TUBO DE ACERO GALVANIZADO PESADO 1/2 PULG CON ROSCA NPT COD 19350",342,2277.72),
-("ELECTRODUCTO TUBO DE ACERO GALVANIZADO PESADO 3/4 PULG CON ROSCA NPT COD 19360",603,5041.08),
-("ELECTRODUCTO TUBO DE ACERO GALVANIZADO PESADO 1 PULG CON ROSCA NPT COD 19370",170,2034.90),
-("ELECTRODUCTO TUBO DE ACERO GALVANIZADO PESADO 1 1/4 PULG CON ROSCA NPT COD 19375",394,6327.64),
-("ELECTRODUCTO TUBO DE ACERO GALVANIZADO PESADO 1 1/2 PULG CON ROSCA NPT COD 19380",143,2970.11),
-("ELECTRODUCTO TUBO DE ACERO GALVANIZADO PESADO 2 PULG CON ROSCA NPT COD 19400",42,1160.04),
-("ELECTRODUCTO TUBO DE ACERO GALVANIZADO NBR5597 2 1/2 PULG CON ROSCA NPT COD 19410",82,3495.66)]
-NETO,BRUTO=9255.08,9717.84
-fob=sum(s[2] for s in sub); assert abs(fob-23307.15)<0.01
+sub=[("ELECTRODUCTO TUBO DE ACERO GALVANIZADO NBR5597 2 1/2 PULG CON ROSCA NPT COD 19410",82,3495.66)]
+NETO,BRUTO=1388.10,1457.50
+fob=sum(s[2] for s in sub); assert abs(fob-3495.66)<0.01
 def fmt(x,d=2):
     s=f"{x:,.{d}f}"; return s.replace(",","X").replace(".",",").replace("X",".")
 # kg neto prorrateado por FOB, ajustando el ultimo para cerrar
@@ -49,8 +43,8 @@ datos=[("Importador","ATENAS ENERGIA S.A. – RUC 80040465-3"),
 ("Medio de transporte","Terrestre – CRT BR-3592-00070 (Rayo Transporte S.R.L.)"),
 ("DU-E de exportación","26BR0022254658"),
 ("Despacho de importación","Provisorio N° 260000000597 – Aduana Puertos y Estibajes"),
-("Peso neto / bruto","9.255,08 kg / 9.717,84 kg"),
-("Valor FOB / cantidad","USD 23.307,15 – 1.776 unidades – MERCOSUR")]
+("Peso neto / bruto","1.388,10 kg / 1.457,50 kg"),
+("Valor FOB / cantidad","USD 3.495,66 – 82 unidades – MERCOSUR")]
 t=d.add_table(rows=0,cols=2); t.style="Table Grid"; t.autofit=False
 for k,v in datos:
     c=t.add_row().cells; c[0].text=k; c[1].text=v
@@ -70,7 +64,7 @@ for i,(s,k) in enumerate(zip(sub,kg),1):
     c=t.add_row().cells
     for j,v in enumerate([str(i),s[0],fmt(s[1],0),fmt(k),fmt(s[2])]): c[j].text=v
 c=t.add_row().cells
-for j,v in enumerate(["","TOTAL",fmt(1776,0),fmt(NETO),fmt(fob)]):
+for j,v in enumerate(["","TOTAL",fmt(82,0),fmt(NETO),fmt(fob)]):
     c[j].text=v; c[j].paragraphs[0].runs[0].bold=True
 t.autofit=False
 for j,w in enumerate([0.8,9.2,2,2.2,2.3]): t.columns[j].width=Cm(w)

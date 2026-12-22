@@ -233,6 +233,14 @@ Rumania 066, Alemania 004, Colombia 480.
 - LPI MIC, liberacion de MP (una
   solicitud por partida de MP; produccion = metros / consumo por unidad que da
   el usuario, ej. 1,38 m/u), estimacion de tasas.
+- LPI ACERO = Licencia Automatica Previa de Importacion de PRODUCTOS SIDERURGICOS, Res. MIC N° 892/2011
+  (NCM 7306.30 y 7306.61): requiere inscripcion previa en el Registro de Importadores de productos
+  siderurgicos (renovacion anual); una licencia por operacion, validez 30 dias corridos; la aprueba el
+  Viceministro de Comercio. Requisitos Art. 5: formulario de solicitud LPI en duplicado, constancia de
+  inscripcion, copia autenticada de factura, datos del importador (razon social, actividad, RUC,
+  direccion, locales de venta/depositos, telefono, correo), del producto (marca, origen/procedencia,
+  volumen y valor por origen, NCM), del exportador, informe tecnico (ensayo) del pais de origen y copia
+  legalizada del certificado de origen.
 - NOTA AL MIC para LPI de ACERO (documento `AUTOLPIACERO=` en el item; ej. Atenas/Elecon 928379,
   7306.30.90 electroductos): generador `historial/gen_nota_mic_lpi_acero_atenas.py` (DOCX + PDF, 1 hoja):
   destinatario Ministro de Industria y Comercio, Ref. LPI productos de acero NCM, importador + despachante,

@@ -300,6 +300,9 @@ NCM, cantidades, origen, acuerdo, marca, sufijos, documentos a presentar
   186-26, camion FCL desde CDE, factura 001-001-0058224): 101-T.P.Import FCL Normal Gs 1.651.003 +
   901-Servicio de Bascula Gs 150.000 = Gs 1.801.003 (IVA 10% incl.).
   Fotocopias AEA (Pto. Seguro Terrestre) 020-001-0025062: Gs 36.000 (72 copias x 500).
+- PUERTO SEGURO FLUVIAL (Villeta), dato real 21/12/2026 (Complast, despacho 20282N, 1x40HC
+  TGBU7256540, factura 001-001-0092996, cotiz. 6.241,03): tasa import fluvial FCL Gs 1.382.962 +
+  manipuleo 137.303 + PBIP 151.033 + bascula/VGM 137.303 + enlace Sofia 102.977 = Gs 1.911.578.
 - 4810.29.90 subfijo PA (presentacion): PA01 bobinas, PA02 hojas, PA03 tiras, PA00 ninguna.
   Papel/carton "ENRESMADO" (en resmas, hojas con ancho x largo) = PA02 EN HOJAS
   (Grafica Paraguaya / Papirus 186-26, ambos subitems). Luego pide ZA = GRAMAJE en g/m2:

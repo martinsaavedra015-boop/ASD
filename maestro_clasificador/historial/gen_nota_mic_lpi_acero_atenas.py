@@ -21,7 +21,7 @@ def P(t="",b=False,al=None,sp=6):
 P("Asunción, 22 de diciembre de 2026",al=WD_ALIGN_PARAGRAPH.RIGHT,sp=2)
 P("Señor",sp=0); P("Viceministro de Comercio",b=True,sp=0); P("Ministerio de Industria y Comercio (MIC)",sp=0)
 P("Presente",b=True,sp=6)
-P("Ref.: Solicitud de Licencia Automática Previa de Importación de Productos Siderúrgicos – Res. MIC N° 892/2011 – NCM 7306.30",b=True,sp=6)
+P("Ref.: Solicitud de Licencia Automática Previa de Importación de Productos Siderúrgicos – Res. MIC N° 892/2011 – NCM 7306.30 – Solicitud VUI N° 26VUISOL0114245T",b=True,sp=6)
 p=P("ATENAS ENERGIA S.A., RUC 80040465-3, con domicilio en Camino a Alberdi, ciudad de Alberdi, "
   "por intermedio de su Despachante de Aduanas SAAVEDRA NIELSEN MARTIN IGNACIO, RUC 4037677-0, "
   "se dirige respetuosamente a Usted a fin de solicitar, conforme a la Resolución MIC N° 892/2011 "
@@ -30,7 +30,8 @@ p=P("ATENAS ENERGIA S.A., RUC 80040465-3, con domicilio en Camino a Alberdi, ciu
   "mercadería detallada a continuación.",sp=8)
 p.alignment=WD_ALIGN_PARAGRAPH.JUSTIFY
 P("Datos de la operación",b=True,sp=4)
-datos=[("Importador","ATENAS ENERGIA S.A. – RUC 80040465-3"),
+datos=[("Solicitud VUI siderúrgicos","26VUISOL0114245T"),
+("Importador","ATENAS ENERGIA S.A. – RUC 80040465-3"),
 ("Domicilio","Camino a Alberdi, ciudad de Alberdi, Dpto. Ñeembucú"),
 ("Actividad principal / contacto","[COMPLETAR actividad principal, teléfono y correo]"),
 ("Registro de Importadores siderúrgicos MIC","[COMPLETAR N° de constancia de inscripción vigente]"),

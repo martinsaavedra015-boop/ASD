@@ -324,6 +324,10 @@ NCM, cantidades, origen, acuerdo, marca, sufijos, documentos a presentar
   EXCEPCION confirmada 22/12/2026 (Atenas/Elecon 597): con factura del AGENTE de carga (Aludra
   001-002-0001292, flete Guarulhos-Asuncion 2.725 = exenta 1.993,90 + gravada 731,10) el usuario
   declara la parte EXENTA (1.993,90), no el flete del CRT (2.043,75).
+  PERO Nilcos/Ballerina CRT SCL43426 (22/12/2026, Chile, transportista Latino America que emite el
+  CRT y la factura 3995 de 1.950 exento + 715 gravado): el usuario confirmo "EL FLETE ESTA BIEN DEL CRT"
+  -> USD 2.600 (CRT). Regla: si el CRT trae flete, usar el CRT; la excepcion de Atenas fue con factura
+  de un AGENTE/forwarder (Aludra). Ante la duda, preguntar.
 - Gastos exentos del agente (despacho/liberacion, etc.) van como AJUSTE A INCLUIR SOLO cuando estan
   en la MISMA factura que el flete. En factura aparte (ej. Aludra 0001293, USD 250) NO se declaran.
 - TERPORT VILLETA, dato real 18/12/2026 (Nilcos, despacho 7875J, 1x40 FULL MRSU9470399, factura

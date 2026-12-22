@@ -47,7 +47,7 @@ notas=["OPERACION: NILCOS S.R.L. - LABORATORIO BALLERINA LTDA (Santiago, Chile).
 "CERTIFICADOS DE ORIGEN ACE 35 (MERCOCHILE): 57005164 (factura 4546, 10 lineas) y 57005097 (factura 4547, 7 lineas). Los 3 items tienen lineas de ambas facturas: CERTIFICADORIGEN=57005164 / 57005097. NCM por linea tomada del CO.",
 "PESOS: neto por linea del CO (kg neto); bruto prorrateado por neto dentro de cada factura; total bruto ajustado a 24.781,24 (CRT).",
 "CANTIDAD: unidad declarada CAJAS (16); 3401.30 cantidad estadistica = KG NETO (exigido por KITAPP); 3305 cantidad estadistica = envases (FCO 10 x 750 ml por caja = 7,5 kg; DOY PACK/DP 12 x 750 ml por caja = 9 kg).",
-"FLETE = USD 1.950,00: parte EXENTA de la factura de Latino America 001-001-0003995 (total 2.665,00; gravada 715,00 no va). SEGURO = USD 53,30: poliza factura 001-001-0003997 (CRT SCL43426).",
+"FLETE = USD 2.600,00 DEL CRT SCL43426 (390 + 2.210; confirmado por el usuario 22/12/2026), NO la parte exenta de la factura 001-001-0003995 (1.950 + 715 gravado). SEGURO = USD 53,30: poliza factura 001-001-0003997 (CRT SCL43426).",
 "DINAVISA solicitud 5224503 (aduana de ingreso EMPEDRIL S.A.; 17 lineas = factura, cantidades en UN y kg neto iguales al CO; agrupada por partida, validez 21/03/2027): item 3305.10 AUTODINAVISA=DNV5224503-0092026; item 3305.90 AUTODINAVISA=DNV5224503-0132026; item 3401.30 AUTODINAVISA=DNV5224503-0172026.",
 "Marca BALLERINA (factura). Sufijos 3305: ZA contenido 750 ml, ZB envases por caja; acondicionadores NA01. 3401.30: NO=MUESTRAS OPCIO1=PRODDIVERSOS + AUTODINAVISA / AUTORIZALPIDOMI."]
 os.chdir(R+"/salidas"); out="ORDEN_NOTAS_NILCOS_BALLERINA_SCL43426"

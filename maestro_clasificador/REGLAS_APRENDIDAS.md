@@ -296,6 +296,10 @@ NCM, cantidades, origen, acuerdo, marca, sufijos, documentos a presentar
   002-011-0018212, cotiz. 6.380): tasas portuarias PORCENTUAL 40 import USD 175,82 + enlace Sofia
   USD 16,50 + PBIP/ISPS USD 24,20 + VGM USD 22,00 = USD 238,52 (IVA incl.) = Gs 1.521.758.
   Fotocopias FJE (Villeta) 001-001-0043011: Gs 58.000 (116 copias x 500).
+- PUERTO SEGURO TERRESTRE (Solucion Logistica), dato real 21/12/2026 (Grafica Paraguaya, Papirus
+  186-26, camion FCL desde CDE, factura 001-001-0058224): 101-T.P.Import FCL Normal Gs 1.651.003 +
+  901-Servicio de Bascula Gs 150.000 = Gs 1.801.003 (IVA 10% incl.).
+  Fotocopias AEA (Pto. Seguro Terrestre) 020-001-0025062: Gs 36.000 (72 copias x 500).
 - 4810.29.90 subfijo PA (presentacion): PA01 bobinas, PA02 hojas, PA03 tiras, PA00 ninguna.
   Papel/carton "ENRESMADO" (en resmas, hojas con ancho x largo) = PA02 EN HOJAS
   (Grafica Paraguaya / Papirus 186-26, ambos subitems). Luego pide ZA = GRAMAJE en g/m2:

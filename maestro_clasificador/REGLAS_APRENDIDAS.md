@@ -96,6 +96,10 @@ error. "Revisa todo antes de enviarme": validar cada archivo antes de mandarlo.
 - PRODDIVERSOS: OPCIO1 = PARA USO HUMANO (VENTANILLA UNICA DEL IMPORTADOR)
   -> la que va cuando la DINAVISA es por VUI. OPCIO2 = uso humano sistema
   convencional. OPCIO3 = uso VETERINARIO (no usar en cosmeticos).
+  OJO (22/12/2026, Nilcos 604): el ORDEN de las opciones del presupuesto PRODDIVERSOS CAMBIA segun la
+  partida (3305.90: 1 convencional / 2 veterinaria / 3 VUI; 3401.30: 1 VUI / 2 convencional / 3
+  veterinaria). Indicar SIEMPRE por TEXTO: "PARA USO HUMANO (VENTANILLA UNICA DEL IMPORTADOR)" cuando
+  la DINAVISA es por VUI; no guiarse por el numero OPCIOx del provisorio.
 - Documento DINAVISA en todos los items: `AUTODINAVISA=<nro solicitud>`.
 - Champu/acondicionador (Ballerina): NA01 para acondicionadores; ZA/ZB.
 - 3924.10: NA01 juegos / NA02 surtidos / NA03 individuales; PA material

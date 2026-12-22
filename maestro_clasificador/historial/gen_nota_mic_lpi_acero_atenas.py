@@ -23,7 +23,6 @@ P("Señor",sp=0); P("Viceministro de Comercio",b=True,sp=0); P("Ministerio de In
 P("Presente",b=True,sp=14)
 P("Ref.: Solicitud de Licencia Automática Previa de Importación de Productos Siderúrgicos – Res. MIC N° 892/2011 – NCM 7306.30 – Solicitud VUI N° 26VUISOL0114245T",b=True,sp=6)
 p=P("ATENAS ENERGIA S.A., RUC 80040465-3, con domicilio en Camino a Alberdi, ciudad de Alberdi, "
-  "por intermedio de su Despachante de Aduanas SAAVEDRA NIELSEN MARTIN IGNACIO, RUC 4037677-0, "
   "se dirige respetuosamente a Usted a fin de solicitar, conforme a la Resolución MIC N° 892/2011 "
   "(Registro de Importadores y Licencia Automática Previa a la Importación de Productos Siderúrgicos, "
   "NCM 7306.30 y 7306.61), la emisión de la Licencia Automática Previa de Importación para la "
@@ -54,10 +53,7 @@ p=P("Se adjuntan (Art. 5° Res. MIC 892/2011): formulario de solicitud de Licenc
   "copia autenticada de la factura comercial, informe técnico / certificado de ensayo del fabricante "
   "(norma NBR 5597/5598), copia legalizada del CO MERCOSUR N° BR082A18260302208600 y CRT.",sp=8); p.alignment=WD_ALIGN_PARAGRAPH.JUSTIFY
 P("Sin otro particular, aprovechamos la ocasión para saludarle muy atentamente.",sp=60)
-t=d.add_table(rows=1,cols=2)
-t.rows[0].cells[0].text="………………………………………\nATENAS ENERGIA S.A.\nRepresentante legal"
-t.rows[0].cells[1].text="………………………………………\nSAAVEDRA NIELSEN MARTIN IGNACIO\nDespachante de Aduanas – RUC 4037677-0"
-for c in t.rows[0].cells: c.paragraphs[0].alignment=WD_ALIGN_PARAGRAPH.CENTER
+P("………………………………………\nATENAS ENERGIA S.A.\nRepresentante legal",al=WD_ALIGN_PARAGRAPH.CENTER)
 d.save(OUT)
 subprocess.run(["soffice","--headless","--convert-to","pdf","--outdir",os.path.dirname(OUT),OUT],check=True,capture_output=True)
 print(OUT)

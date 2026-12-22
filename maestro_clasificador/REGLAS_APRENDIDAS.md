@@ -258,7 +258,8 @@ Rumania 066, Alemania 004, Colombia 480.
   INTN, Ref. solicitud de Informe Tecnico, un parrafo (para LPI Res. 892/2011) y SOLO mercaderia, NCM,
   cantidad y kilo neto del item que pide LPI (+ origen/fabricante/factura en una linea); sin subitems.
 - NOTA AL MIC (LPI): SIN cuadro de "Datos de la operacion" ni datos de la empresa (usuario 22/12/2026).
-  Solo: referencia con N° de solicitud VUI, parrafo de solicitud, una linea SOLO "Factura N° xxx", tabla de detalle (desc/cant/kg neto/FOB), adjuntos y firmas.
+  Solo: referencia con N° de solicitud VUI, parrafo de solicitud, una linea SOLO "Factura N° xxx", tabla de detalle (desc/cant/kg neto/FOB), adjuntos y SOLO firma del importador
+  (NO mencionar ni hacer firmar al despachante).
 - `AUTOLPIACERO=` lleva el NUMERO DE SOLICITUD VUI de siderurgicos (formato 26VUISOLxxxxxxxX, ej.
   Atenas 597: AUTOLPIACERO=26VUISOL0114245T).
 - NOTA AL MIC para LPI de ACERO (documento `AUTOLPIACERO=` en el item; ej. Atenas/Elecon 928379,

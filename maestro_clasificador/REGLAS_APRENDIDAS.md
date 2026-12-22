@@ -233,6 +233,11 @@ Rumania 066, Alemania 004, Colombia 480.
 - LPI MIC, liberacion de MP (una
   solicitud por partida de MP; produccion = metros / consumo por unidad que da
   el usuario, ej. 1,38 m/u), estimacion de tasas.
+- NOTA AL MIC para LPI de ACERO (documento `AUTOLPIACERO=` en el item; ej. Atenas/Elecon 928379,
+  7306.30.90 electroductos): generador `historial/gen_nota_mic_lpi_acero_atenas.py` (DOCX + PDF, 1 hoja):
+  destinatario Ministro de Industria y Comercio, Ref. LPI productos de acero NCM, importador + despachante,
+  tabla de datos (proveedor, factura, origen, NCM, incoterm, CRT, DU-E, despacho, cant., kg, FOB, acuerdo),
+  detalle por subitem (cant., kg neto prorrateado por FOB, FOB), adjuntos y firmas importador/despachante.
 
 ## 7. PDFs y fotos
 

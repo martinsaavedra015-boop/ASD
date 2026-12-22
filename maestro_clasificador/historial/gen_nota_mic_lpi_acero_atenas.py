@@ -1,56 +1,39 @@
-# Nota al MIC - solicitud LPI acero, Atenas Energia / Elecon 928379 (item 2 del provisorio 597)
+# Nota al MIC - Licencia Previa de Importacion (siderurgicos) - Atenas/Elecon 928379
+# Formato SIMPLE segun modelo del usuario (nota Man Pizzo cables, 08/07/2026)
 from docx import Document
 from docx.shared import Pt, Cm
 from docx.enum.text import WD_ALIGN_PARAGRAPH
 import subprocess, os
 OUT="/home/user/ASD/maestro_clasificador/salidas/ATENAS_ELECON_928379/NOTA MIC LPI ACERO ATENAS 928379.docx"
-sub=[("ELECTRODUCTO TUBO DE ACERO GALVANIZADO NBR5597 2 1/2 PULG CON ROSCA NPT COD 19410",82,3495.66)]
-NETO,BRUTO=1388.10,1457.50
-fob=sum(s[2] for s in sub); assert abs(fob-3495.66)<0.01
-def fmt(x,d=2):
-    s=f"{x:,.{d}f}"; return s.replace(",","X").replace(".",",").replace("X",".")
-# kg neto prorrateado por FOB, ajustando el ultimo para cerrar
-kg=[round(NETO*s[2]/fob,2) for s in sub]; kg[-1]=round(NETO-sum(kg[:-1]),2)
-d=Document()
-st=d.styles["Normal"]; st.font.name="Arial"; st.font.size=Pt(11)
-for s in d.sections: s.left_margin=s.right_margin=Cm(2.5); s.top_margin=Cm(2.5); s.bottom_margin=Cm(2)
-def P(t="",b=False,al=None,sp=6):
-    p=d.add_paragraph(); r=p.add_run(t); r.bold=b; p.paragraph_format.space_after=Pt(sp)
-    if al: p.alignment=al
+d=Document(); s=d.sections[0]
+s.page_width=Cm(21); s.page_height=Cm(29.7)
+s.top_margin=Cm(5); s.bottom_margin=Cm(2.5); s.left_margin=Cm(3); s.right_margin=Cm(2.5)
+st=d.styles["Normal"]; st.font.name="Times New Roman"; st.font.size=Pt(12)
+def P(t="",al=None,sp=6,ind=None):
+    p=d.add_paragraph(); p.paragraph_format.space_after=Pt(sp)
+    if t: p.add_run(t)
+    if al is not None: p.alignment=al
+    if ind: p.paragraph_format.first_line_indent=ind
     return p
-P("Asunción, 22 de diciembre de 2026",al=WD_ALIGN_PARAGRAPH.RIGHT,sp=20)
-P("Señor",sp=0); P("Viceministro de Comercio",b=True,sp=0); P("Ministerio de Industria y Comercio (MIC)",sp=0)
-P("Presente",b=True,sp=14)
-P("Ref.: Solicitud de Licencia Previa de Importación de Productos Siderúrgicos – Res. MIC N° 892/2011 – NCM 7306.30 – Solicitud VUI N° 26VUISOL0114245T",b=True,sp=6)
-p=P("ATENAS ENERGIA S.A., RUC 80040465-3, con domicilio en Camino a Alberdi, ciudad de Alberdi, "
-  "se dirige respetuosamente a Usted a fin de solicitar, conforme a la Resolución MIC N° 892/2011 "
-  "(Registro de Importadores y Licencia Previa a la Importación de Productos Siderúrgicos, "
-  "NCM 7306.30 y 7306.61), la emisión de la Licencia Previa de Importación para la "
-  "mercadería detallada a continuación.",sp=8)
-p.alignment=WD_ALIGN_PARAGRAPH.JUSTIFY
-P("Factura N° 928379",sp=8)
-P("Detalle de la mercadería",b=True,sp=4)
-t=d.add_table(rows=1,cols=5); t.style="Table Grid"
-for i,h in enumerate(["#","Descripción","Cant. (UN)","Kg neto","FOB USD"]):
-    t.rows[0].cells[i].text=h; t.rows[0].cells[i].paragraphs[0].runs[0].bold=True
-for i,(s,k) in enumerate(zip(sub,kg),1):
-    c=t.add_row().cells
-    for j,v in enumerate([str(i),s[0],fmt(s[1],0),fmt(k),fmt(s[2])]): c[j].text=v
-c=t.add_row().cells
-for j,v in enumerate(["","TOTAL",fmt(82,0),fmt(NETO),fmt(fob)]):
-    c[j].text=v; c[j].paragraphs[0].runs[0].bold=True
-t.autofit=False
-for j,w in enumerate([0.8,9.2,2,2.2,2.3]): t.columns[j].width=Cm(w)
-for r in t.rows:
-    for j,w in enumerate([0.8,9.2,2,2.2,2.3]):
-        r.cells[j].width=Cm(w)
-        for pp in r.cells[j].paragraphs:
-            for rr in pp.runs: rr.font.size=Pt(8.5)
-            if j>=2: pp.alignment=WD_ALIGN_PARAGRAPH.RIGHT
-P("",sp=0)
-P("",sp=0)
-P("Sin otro particular, aprovechamos la ocasión para saludarle muy atentamente.",sp=60)
-P("………………………………………\nATENAS ENERGIA S.A.\nRepresentante legal",al=WD_ALIGN_PARAGRAPH.CENTER)
+P("Asunción, 22 de diciembre del 2026.",sp=24)
+p=P(sp=0); p.add_run("SU EXCELENCIA SEÑOR")
+p=P(sp=0); p.add_run("MINISTRO DE INDUSTRIA Y COMERCIO")
+p=P(sp=18); r=p.add_run("E.        S.        D."); r.underline=True
+P("De nuestra consideración.",sp=12)
+p=P(al=WD_ALIGN_PARAGRAPH.JUSTIFY,ind=Cm(1.5),sp=6)
+p.add_run("Tengo el agrado de dirigirme a Ud., con la intención de solicitar por donde corresponda la ")
+p.add_run("LICENCIA").bold=True
+p.add_run(" PREVIA de importación para la firma ATENAS ENERGIA S.A. para el desaduanamiento de 82 unidades "
+          "de tubos de acero (electroductos), amparado por la factura comercial Nro: ")
+p.add_run("928379").bold=True
+p.add_run(", ingresados ante la Administración de Aduana de ")
+p.add_run("PUERTOS Y ESTIBAJES").bold=True
+p.add_run(".")
+p=P(al=WD_ALIGN_PARAGRAPH.JUSTIFY,ind=Cm(1.5),sp=0)
+p.add_run("Sin otro particular, hago propicia la ocasión para saludarlo muy atentamente con el respeto que Ud., se merece.")
+for _ in range(6): P(sp=0)
+P("………………………………………",al=WD_ALIGN_PARAGRAPH.RIGHT,sp=0)
+P("ATENAS ENERGIA S.A.",al=WD_ALIGN_PARAGRAPH.RIGHT,sp=0)
 d.save(OUT)
 subprocess.run(["soffice","--headless","--convert-to","pdf","--outdir",os.path.dirname(OUT),OUT],check=True,capture_output=True)
 print(OUT)

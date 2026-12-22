@@ -257,9 +257,14 @@ Rumania 066, Alemania 004, Colombia 480.
   `historial/gen_nota_intn_informe_atenas.py`). FORMATO SIMPLE (pedido del usuario): al Presidente del
   INTN, Ref. solicitud de Informe Tecnico, un parrafo (para LPI Res. 892/2011) y SOLO mercaderia, NCM,
   cantidad y kilo neto del item que pide LPI (+ origen/fabricante/factura en una linea); sin subitems.
-- NOTA AL MIC (LPI): SIN cuadro de "Datos de la operacion" ni datos de la empresa (usuario 22/12/2026).
-  Solo: referencia con N° de solicitud VUI, parrafo de solicitud, una linea SOLO "Factura N° xxx", tabla de detalle (desc/cant/kg neto/FOB), SIN parrafo de adjuntos, y SOLO firma del importador
-  (NO mencionar ni hacer firmar al despachante).
+- NOTA AL MIC (LPI) = formato del MODELO del usuario (nota Man Pizzo cables 08/07/2026), Times 12,
+  para membrete del importador: "Asuncion, <fecha>." / SU EXCELENCIA SEÑOR / MINISTRO DE INDUSTRIA Y
+  COMERCIO / E. S. D. / De nuestra consideracion. / UN parrafo: "Tengo el agrado de dirigirme a Ud., con
+  la intencion de solicitar por donde corresponda la LICENCIA PREVIA de importacion para la firma
+  <IMPORTADOR> para el desaduanamiento de <N> unidades de <mercaderia>, amparado por la factura comercial
+  Nro: <factura>, ingresados ante la Administracion de Aduana de <ADUANA>." / saludo / firma SOLO del
+  importador. SIN tablas, SIN adjuntos, SIN despachante, SIN "automatica". Generador:
+  historial/gen_nota_mic_lpi_acero_atenas.py.
 - `AUTOLPIACERO=` lleva el NUMERO DE SOLICITUD VUI de siderurgicos (formato 26VUISOLxxxxxxxX, ej.
   Atenas 597: AUTOLPIACERO=26VUISOL0114245T).
 - NOTA AL MIC para LPI de ACERO (documento `AUTOLPIACERO=` en el item; ej. Atenas/Elecon 928379,

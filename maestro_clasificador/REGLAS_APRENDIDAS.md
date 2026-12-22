@@ -303,6 +303,9 @@ NCM, cantidades, origen, acuerdo, marca, sufijos, documentos a presentar
 - PUERTO SEGURO FLUVIAL (Villeta), dato real 21/12/2026 (Complast, despacho 20282N, 1x40HC
   TGBU7256540, factura 001-001-0092996, cotiz. 6.241,03): tasa import fluvial FCL Gs 1.382.962 +
   manipuleo 137.303 + PBIP 151.033 + bascula/VGM 137.303 + enlace Sofia 102.977 = Gs 1.911.578.
+  Mismo dia, Mileto (despacho 20245M, 1x40HC MIEU3535592, PSF 001-001-0092979): tasa import FCL
+  Gs 3.003.422 (mayor por valor) + mismos servicios + verificacion visual 171.628 + precinto PSF
+  102.977 = Gs 3.806.643. Fotocopias MM (Villeta): Complast Gs 36.000, Mileto Gs 52.000.
 - 4810.29.90 subfijo PA (presentacion): PA01 bobinas, PA02 hojas, PA03 tiras, PA00 ninguna.
   Papel/carton "ENRESMADO" (en resmas, hojas con ancho x largo) = PA02 EN HOJAS
   (Grafica Paraguaya / Papirus 186-26, ambos subitems). Luego pide ZA = GRAMAJE en g/m2:

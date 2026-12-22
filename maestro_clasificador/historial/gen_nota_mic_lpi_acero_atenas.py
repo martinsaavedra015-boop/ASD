@@ -21,11 +21,11 @@ def P(t="",b=False,al=None,sp=6):
 P("Asunción, 22 de diciembre de 2026",al=WD_ALIGN_PARAGRAPH.RIGHT,sp=20)
 P("Señor",sp=0); P("Viceministro de Comercio",b=True,sp=0); P("Ministerio de Industria y Comercio (MIC)",sp=0)
 P("Presente",b=True,sp=14)
-P("Ref.: Solicitud de Licencia Automática Previa de Importación de Productos Siderúrgicos – Res. MIC N° 892/2011 – NCM 7306.30 – Solicitud VUI N° 26VUISOL0114245T",b=True,sp=6)
+P("Ref.: Solicitud de Licencia Previa de Importación de Productos Siderúrgicos – Res. MIC N° 892/2011 – NCM 7306.30 – Solicitud VUI N° 26VUISOL0114245T",b=True,sp=6)
 p=P("ATENAS ENERGIA S.A., RUC 80040465-3, con domicilio en Camino a Alberdi, ciudad de Alberdi, "
   "se dirige respetuosamente a Usted a fin de solicitar, conforme a la Resolución MIC N° 892/2011 "
-  "(Registro de Importadores y Licencia Automática Previa a la Importación de Productos Siderúrgicos, "
-  "NCM 7306.30 y 7306.61), la emisión de la Licencia Automática Previa de Importación para la "
+  "(Registro de Importadores y Licencia Previa a la Importación de Productos Siderúrgicos, "
+  "NCM 7306.30 y 7306.61), la emisión de la Licencia Previa de Importación para la "
   "mercadería detallada a continuación.",sp=8)
 p.alignment=WD_ALIGN_PARAGRAPH.JUSTIFY
 P("Factura N° 928379",sp=8)

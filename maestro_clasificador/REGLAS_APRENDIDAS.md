@@ -319,6 +319,11 @@ NCM, cantidades, origen, acuerdo, marca, sufijos, documentos a presentar
   se declara el flete y el seguro del CRT (campo 15, gastos a pagar por el destinatario),
   convertidos a la moneda de la factura con la cotizacion del dia. NO se usa la factura de
   flete local (ej. TRINSA 001-004-0000046, parte exenta) cuando hay CRT con flete.
+  EXCEPCION confirmada 22/12/2026 (Atenas/Elecon 597): con factura del AGENTE de carga (Aludra
+  001-002-0001292, flete Guarulhos-Asuncion 2.725 = exenta 1.993,90 + gravada 731,10) el usuario
+  declara la parte EXENTA (1.993,90), no el flete del CRT (2.043,75).
+- Gastos exentos del agente (despacho/liberacion, etc.) van como AJUSTE A INCLUIR SOLO cuando estan
+  en la MISMA factura que el flete. En factura aparte (ej. Aludra 0001293, USD 250) NO se declaran.
 - TERPORT VILLETA, dato real 18/12/2026 (Nilcos, despacho 7875J, 1x40 FULL MRSU9470399, factura
   002-011-0018212, cotiz. 6.380): tasas portuarias PORCENTUAL 40 import USD 175,82 + enlace Sofia
   USD 16,50 + PBIP/ISPS USD 24,20 + VGM USD 22,00 = USD 238,52 (IVA incl.) = Gs 1.521.758.

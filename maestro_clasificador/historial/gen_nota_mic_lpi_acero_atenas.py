@@ -84,7 +84,7 @@ P("",sp=0)
 p=P("Se adjuntan (Art. 5° Res. MIC 892/2011): formulario de solicitud de Licencia Previa de Importación "
   "(en duplicado), constancia de inscripción en el Registro de Importadores de Productos Siderúrgicos, "
   "copia autenticada de la factura comercial, informe técnico / certificado de ensayo del fabricante "
-  "(norma NBR 5597/5598), copia legalizada del certificado de origen, lista de empaque y CRT.",sp=8); p.alignment=WD_ALIGN_PARAGRAPH.JUSTIFY
+  "(norma NBR 5597/5598), copia legalizada del certificado de origen MERCOSUR N° BR082A18260302208600, lista de empaque y CRT.",sp=8); p.alignment=WD_ALIGN_PARAGRAPH.JUSTIFY
 P("Sin otro particular, aprovechamos la ocasión para saludarle muy atentamente.",sp=10)
 t=d.add_table(rows=1,cols=2)
 t.rows[0].cells[0].text="………………………………………\nATENAS ENERGIA S.A.\nRepresentante legal"

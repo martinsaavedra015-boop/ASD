@@ -48,10 +48,7 @@ for r in t.rows:
             for rr in pp.runs: rr.font.size=Pt(8.5)
             if j>=2: pp.alignment=WD_ALIGN_PARAGRAPH.RIGHT
 P("",sp=0)
-p=P("Se adjuntan (Art. 5° Res. MIC 892/2011): formulario de solicitud de Licencia Previa de Importación "
-  "(en duplicado), constancia de inscripción en el Registro de Importadores de Productos Siderúrgicos, "
-  "copia autenticada de la factura comercial, informe técnico / certificado de ensayo del fabricante "
-  "(norma NBR 5597/5598), copia legalizada del CO MERCOSUR N° BR082A18260302208600 y CRT.",sp=8); p.alignment=WD_ALIGN_PARAGRAPH.JUSTIFY
+P("",sp=0)
 P("Sin otro particular, aprovechamos la ocasión para saludarle muy atentamente.",sp=60)
 P("………………………………………\nATENAS ENERGIA S.A.\nRepresentante legal",al=WD_ALIGN_PARAGRAPH.CENTER)
 d.save(OUT)

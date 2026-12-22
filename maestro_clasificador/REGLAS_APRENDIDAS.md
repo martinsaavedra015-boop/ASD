@@ -364,3 +364,9 @@ NCM, cantidades, origen, acuerdo, marca, sufijos, documentos a presentar
   Papel/carton "ENRESMADO" (en resmas, hojas con ancho x largo) = PA02 EN HOJAS
   (Grafica Paraguaya / Papirus 186-26, ambos subitems). Luego pide ZA = GRAMAJE en g/m2:
   valor numerico del gramaje de la factura (Vitaplus 295 GRM -> ZA=295).
+
+## Camiones de Chile (Nilcos/Ballerina y otros) - aduana (usuario 22/12/2026)
+- El paso de Falcon (Clorinda/Puerto Falcon) esta CERRADO: todos los camiones entran por ENCARNACION
+  y hacen el despacho en ENCARNACION (aduana 007). En la solicitud DINAVISA la aduana de ingreso debe ser
+  ENCARNACION y el medio de transporte TERRESTRE (no Empedril, no aereo). Si una DINAVISA dice otra aduana,
+  avisar para rectificar.

@@ -134,6 +134,9 @@ error. "Revisa todo antes de enviarme": validar cada archivo antes de mandarlo.
   "La cantidad estadistica no es igual a la cantidad unidad declarada al realizar
   la conversion". 6116.10 (guantes): declarada PAR (08), estadistica UNIDAD (07)
   -> cant. estadistica = pares x 2 (item y subitems). Aplicado tambien a 6216.00.
+  7306 (tubos, ej. 7306.30.90 / 7306.90.90): unidad estadistica KG -> cantidad estadistica (col H) =
+  PESO NETO del item, y en subitems el kg neto prorrateado (KITAPP: "La cantidad estadistica 82 tiene
+  que ser igual al peso neto 1,388.1", Atenas 597). Si no, KITAPP pisa el neto con la cantidad.
 
 - Presupuesto KITAPP "PRENDASIAVALREF" (prendas de origen asiatico, valor
   referencial): 6116.10 guantes de arquero -> "GUANTES DE PUNTO, RECUBIERTOS CON

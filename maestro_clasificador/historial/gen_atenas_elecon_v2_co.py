@@ -25,6 +25,11 @@ c90[5]=fd(fob90); c90[6]=c90[7]=str(q90); c90[8]=fd(br90); c90[12]=fd(ne90)
 BRUTO_CRT=12225.937
 otros=sum(F(r[8]) for r in rows if r[0]=="N" and not r[1].startswith("7306"))
 br90=round(BRUTO_CRT-otros-br30,3); c90[8]=f"{br90:.3f}".replace(".",",")
+# UNIDAD ESTADISTICA de 7306 = KG: cantidad estadistica (col H) = peso neto (KITAPP: "La cantidad
+# estadistica 82 tiene que ser igual al peso neto 1,388.1"). Subitems: estadistica = kg neto prorrateado por FOB.
+c30[7]=c30[12]; c90[7]=c90[12]
+kgs=[round(ne90*F(x[1])/fob90,2) for x in s90]; kgs[-1]=round(ne90-sum(kgs[:-1]),2)
+s90=[x[:5]+[fd(k)]+x[6:] for x,k in zip(s90,kgs)]
 new=rows[:i0]+[c30]+[c90]+s90+rows[i1:]
 filas=[dict(zip("ABCDEFGHIJKLMNO",r)) for r in new]
 notas=[r[1] for r in openpyxl.load_workbook(base+".xlsx").worksheets[1].iter_rows(min_row=2,values_only=True) if r[1]]

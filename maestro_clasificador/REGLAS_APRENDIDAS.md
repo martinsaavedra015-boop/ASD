@@ -257,6 +257,8 @@ Rumania 066, Alemania 004, Colombia 480.
   `historial/gen_nota_intn_informe_atenas.py`). FORMATO SIMPLE (pedido del usuario): al Presidente del
   INTN, Ref. solicitud de Informe Tecnico, un parrafo (para LPI Res. 892/2011) y SOLO mercaderia, NCM,
   cantidad y kilo neto del item que pide LPI (+ origen/fabricante/factura en una linea); sin subitems.
+- `AUTOLPIACERO=` lleva el NUMERO DE SOLICITUD VUI de siderurgicos (formato 26VUISOLxxxxxxxX, ej.
+  Atenas 597: AUTOLPIACERO=26VUISOL0114245T).
 - NOTA AL MIC para LPI de ACERO (documento `AUTOLPIACERO=` en el item; ej. Atenas/Elecon 928379,
   7306.30.90 electroductos): generador `historial/gen_nota_mic_lpi_acero_atenas.py` (DOCX + PDF, 1 hoja):
   destinatario Ministro de Industria y Comercio, Ref. LPI productos de acero NCM, importador + despachante,

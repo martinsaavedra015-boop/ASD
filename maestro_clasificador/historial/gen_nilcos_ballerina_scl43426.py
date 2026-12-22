@@ -34,9 +34,10 @@ for ncm,cod,txt in ITEMS:
     x=[l for l in L if l[7]==ncm]
     cj=sum(l[3] for l in x); u=sum(l[3]*l[6] for l in x); fob=sum(l[4] for l in x)
     ne=sum(l[5] for l in x); b=round(sum(br[l[1]+l[0]] for l in x),2); brs.append(b)
-    filas.append(dict(zip("ABCDEFGHIJKLMNO",["N",cod,"MERCOCHILE",f"{txt} EN {cj} CAJAS DETALLADO EN SUBITEM","16",fd(fob),str(cj),str(u),fd(b),"2","512","512",fd(ne),"ML","BALLERINA"])))
+    kg_est = ncm=="3401.30"   # 3401.30: unidad estadistica KG (KITAPP: "cantidad estadistica 7,800 tiene que ser igual al peso neto 5,850")
+    filas.append(dict(zip("ABCDEFGHIJKLMNO",["N",cod,"MERCOCHILE",f"{txt} EN {cj} CAJAS DETALLADO EN SUBITEM","16",fd(fob),str(cj),fd(ne) if kg_est else str(u),fd(b),"2","512","512",fd(ne),"ML","BALLERINA"])))
     for l in x:
-        filas.append(dict(zip("ABCDEFGHIJKLMNO",[str(l[3]),fd(l[4]),"ML","BALLERINA",f"{l[2]} {l[1]}",str(l[3]*l[6])]+[""]*9)))
+        filas.append(dict(zip("ABCDEFGHIJKLMNO",[str(l[3]),fd(l[4]),"ML","BALLERINA",f"{l[2]} {l[1]}",fd(l[5]) if kg_est else str(l[3]*l[6])]+[""]*9)))
 # bruto exacto 24.781,24 (CRT)
 dif=round(24781.24-sum(brs),2)
 if dif:
@@ -45,7 +46,7 @@ notas=["OPERACION: NILCOS S.R.L. - LABORATORIO BALLERINA LTDA (Santiago, Chile).
 "CRT SCL43426 (Latino America S.R.L., Santiago -> Asuncion, 20/11/2026): 2.790 cajas, PB 24.781,24 / PN 23.033,40 kg, FCA USD 25.381,60. EXP 352/26. MIC/DTA con poliza de seguro.",
 "CERTIFICADOS DE ORIGEN ACE 35 (MERCOCHILE): 57005164 (factura 4546, 10 lineas) y 57005097 (factura 4547, 7 lineas). Los 3 items tienen lineas de ambas facturas: CERTIFICADORIGEN=57005164 / 57005097. NCM por linea tomada del CO.",
 "PESOS: neto por linea del CO (kg neto); bruto prorrateado por neto dentro de cada factura; total bruto ajustado a 24.781,24 (CRT).",
-"CANTIDAD: unidad declarada CAJAS (16); cantidad estadistica = envases (FCO 10 x 750 ml por caja = 7,5 kg; DOY PACK/DP 12 x 750 ml por caja = 9 kg).",
+"CANTIDAD: unidad declarada CAJAS (16); 3401.30 cantidad estadistica = KG NETO (exigido por KITAPP); 3305 cantidad estadistica = envases (FCO 10 x 750 ml por caja = 7,5 kg; DOY PACK/DP 12 x 750 ml por caja = 9 kg).",
 "FLETE = USD 1.950,00: parte EXENTA de la factura de Latino America 001-001-0003995 (total 2.665,00; gravada 715,00 no va). SEGURO = USD 53,30: poliza factura 001-001-0003997 (CRT SCL43426).",
 "DINAVISA solicitud 5224503 (aduana de ingreso EMPEDRIL S.A.; 17 lineas = factura, cantidades en UN y kg neto iguales al CO; agrupada por partida, validez 21/03/2027): item 3305.10 AUTODINAVISA=DNV5224503-0092026; item 3305.90 AUTODINAVISA=DNV5224503-0132026; item 3401.30 AUTODINAVISA=DNV5224503-0172026.",
 "Marca BALLERINA (factura). Sufijos 3305: ZA contenido 750 ml, ZB envases por caja; acondicionadores NA01. 3401.30: NO=MUESTRAS OPCIO1=PRODDIVERSOS + AUTODINAVISA / AUTORIZALPIDOMI."]

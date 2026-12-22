@@ -137,6 +137,8 @@ error. "Revisa todo antes de enviarme": validar cada archivo antes de mandarlo.
   7306 (tubos, ej. 7306.30.90 / 7306.90.90): unidad estadistica KG -> cantidad estadistica (col H) =
   PESO NETO del item, y en subitems el kg neto prorrateado (KITAPP: "La cantidad estadistica 82 tiene
   que ser igual al peso neto 1,388.1", Atenas 597). Si no, KITAPP pisa el neto con la cantidad.
+  3401.30 (jabon liquido Ballerina): tambien unidad estadistica KG -> cant. estadistica = kg neto
+  (item y subitems) (KITAPP "7,800 tiene que ser igual al peso neto 5,850", Nilcos despacho 604).
 
 - Presupuesto KITAPP "PRENDASIAVALREF" (prendas de origen asiatico, valor
   referencial): 6116.10 guantes de arquero -> "GUANTES DE PUNTO, RECUBIERTOS CON

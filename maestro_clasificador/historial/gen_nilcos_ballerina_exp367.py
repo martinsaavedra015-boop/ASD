@@ -25,7 +25,7 @@ for ncm,cod,txt in ITEMS:
     for l in x:
         filas.append(dict(zip("ABCDEFGHIJKLMNO",[str(l["cj"]),fd(l["fob"]),"ML",l["marca"],f'{limpio(l["desc"])} FACT {l["f"]}',str(l["u"])]+[""]*9)))
 notas=["OPERACION: NILCOS S.R.L. - LABORATORIO BALLERINA LTDA (Chile). Facturas 4569 (USD 20.907,27, 2.177 cajas) y 4570 (USD 6.649,48, 712 cajas), 29/11/2026, planilla EXP 367/26. Total USD 27.556,75, 2.889 cajas, 30.376 envases, neto 22.366,98 / bruto 24.269,79 kg. Origen CHILE 512.",
-"CRT SCL45126 (Latino America S.R.L., 01/12/2026). Aduana de ingreso (DINAVISA): EMPEDRIL S.A., llegada 19/12/2026. FLETE: del CRT (regla). SEGURO: poliza Latino America (pendiente).",
+"CRT SCL45126 (Latino America S.R.L., Los Andes 01/12/2026): 2.889 cajas, PB 24.269,79 / PN 22.366,98, FCA USD 27.556,75. FLETE = USD 2.600,00 DEL CRT (390 origen/frontera + 2.210 frontera/destino, flete collect). SEGURO: por cuenta del importador -> poliza Latino America (pendiente). Facturas 29/11/2026 FCA, vencimiento 27/02/2027 (90 dias) = A CREDITO. Bruto factura 4569 18.157,33 / 4570 6.112,46 (lineas de planilla suman 18.157,34 / 6.112,45; total igual 24.269,79). Aduana de ingreso (DINAVISA): EMPEDRIL S.A.",
 "DINAVISA solicitud 5231369 (PENDIENTE, agrupada por partida): AUTODINAVISA por item cuando se apruebe.",
 "CERTIFICADOS DE ORIGEN ACE 35: pendientes -> CERTIFICADORIGEN=<CO 4569> / <CO 4570> en ambos items.",
 "Pesos y FOB por linea de la planilla EXP 367/26. Cant. declarada CAJAS (16); cant. estadistica = envases.",

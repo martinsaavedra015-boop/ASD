@@ -29,8 +29,7 @@ p=P("ATENAS ENERGIA S.A., RUC 80040465-3, con domicilio en Camino a Alberdi, ciu
   "NCM 7306.30 y 7306.61), la emisión de la Licencia Automática Previa de Importación para la "
   "mercadería detallada a continuación.",sp=8)
 p.alignment=WD_ALIGN_PARAGRAPH.JUSTIFY
-P("Mercadería: NCM 7306.30.90 – Origen: Brasil – Fabricante: ELECON INDUSTRIA E COMERCIO LTDA – "
-  "Factura N° 928379 del 23/10/2026.",sp=8)
+P("Factura N° 928379",sp=8)
 P("Detalle de la mercadería",b=True,sp=4)
 t=d.add_table(rows=1,cols=5); t.style="Table Grid"
 for i,h in enumerate(["#","Descripción","Cant. (UN)","Kg neto","FOB USD"]):

@@ -370,3 +370,11 @@ NCM, cantidades, origen, acuerdo, marca, sufijos, documentos a presentar
   y hacen el despacho en ENCARNACION (aduana 007). En la solicitud DINAVISA la aduana de ingreso debe ser
   ENCARNACION y el medio de transporte TERRESTRE (no Empedril, no aereo). Si una DINAVISA dice otra aduana,
   avisar para rectificar.
+
+## Nota al INTN (informe tecnico para LPI siderurgicos) - formato firmado por el usuario (Atenas 928379, 22/12/2026)
+- Membrete del importador, Arial 11: fecha / Señor / Presidente / INTN / Presente / Ref.: Solicitud de Informe Tecnico – <mercaderia>.
+  Parrafo: "<IMPORTADOR>, RUC ..., se dirige respetuosamente a Usted a fin de solicitar la emision del Informe Tecnico
+  correspondiente a la siguiente mercaderia, requerido para la Licencia Previa de Importacion de Productos Siderurgicos
+  (Resolucion MIC N° 892/2011):" + tabla Mercaderia / NCM / Cantidad / Peso neto (solo el item LPI) + linea
+  "Origen – Fabricante – Factura N° ... del ..." + saludo + firma SOLO del importador (sin despachante).
+  Generador: historial/gen_nota_intn_informe_atenas_502284.py. Nota MIC: gen_nota_mic_lpi_acero_atenas_502284.py.

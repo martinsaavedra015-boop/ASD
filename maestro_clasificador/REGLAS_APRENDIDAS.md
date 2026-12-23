@@ -378,3 +378,9 @@ NCM, cantidades, origen, acuerdo, marca, sufijos, documentos a presentar
   (Resolucion MIC N° 892/2011):" + tabla Mercaderia / NCM / Cantidad / Peso neto (solo el item LPI) + linea
   "Origen – Fabricante – Factura N° ... del ..." + saludo + firma SOLO del importador (sin despachante).
   Generador: historial/gen_nota_intn_informe_atenas_502284.py. Nota MIC: gen_nota_mic_lpi_acero_atenas_502284.py.
+
+## CO parcial (Olier/Linea Brasil LB 3732, 23/12/2026)
+- Todo lo que ampara el CO va con acuerdo (MERCOSUR + CERTIFICADORIGEN); las lineas que el CO no ampara
+  (ej. repuestos/accesorios) van en items aparte SIN ACUERDO. Confirmado por el usuario.
+- Accesorios de muebles: tornillos (73.18) y herrajes de metal (83.02) salen del Cap. 94 (Nota 1 d);
+  partes de cuero identificables para el mueble -> 9403.99.

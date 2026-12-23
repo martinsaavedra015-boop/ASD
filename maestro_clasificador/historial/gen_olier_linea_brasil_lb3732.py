@@ -10,7 +10,7 @@ pl=subprocess.run(["pdftotext","-layout",sys.argv[2],"-"],capture_output=True,te
 def filas_(txt): return [re.split(r" {2,}",l.strip()) for l in txt.splitlines() if re.match(r"^ *[0-9]{9}",l)]
 I=filas_(inv); P=filas_(pl); assert len(I)==len(P)==33
 # NCM corregidas para los 4 accesorios (factura trae NCM sin fundamento: 8305.20 = grapas, 4202.21 = bolsos, 7604.29 = barras)
-FIX={"TORNILLO PHILIPS":"7318.12","MANIJA DE CUERO":"4205.00","BOTÓN ALUMINIO POLIDO":"8302.42"}
+FIX={"TORNILLO PHILIPS":"7318.12","MANIJA DE CUERO":"9403.99","BOTÓN ALUMINIO POLIDO":"8302.42"}
 L=[]
 for a,b in zip(I,P):
     desc=next(x for x in a if re.search(r"[A-Z]{3}",x) and not x.startswith("8") and x!="-")
@@ -34,7 +34,7 @@ IT=[("9403.50.00","9403.50.00.000F","MUEBLES DE MADERA DE LOS TIPOS UTILIZADOS E
     ("9403.91.00","9403.91.00.000Z","DE MADERA","MERCOSUR"),
     ("3919.90.90","3919.90.90.000M","LAS DEMAS","SIN ACUERDO"),
     ("7318.12.00","7318.12.00.000M","LOS DEMAS TORNILLOS PARA MADERA","SIN ACUERDO"),
-    ("4205.00.00","4205.00.00.000Q","LAS DEMAS MANUFACTURAS DE CUERO","SIN ACUERDO"),
+    ("9403.99.00","9403.99.00.000V","LAS DEMAS","SIN ACUERDO"),
     ("8302.42.00","8302.42.00.000G","LOS DEMAS GUARNICIONES HERRAJES Y ARTICULOS SIMILARES PARA MUEBLES","SIN ACUERDO")]
 cab=[]
 for ncm,cod,txt,ac in IT:
@@ -55,7 +55,7 @@ notas=["OPERACION: OLIER S.A. (RUC 80026692-7) - LINEA BRASIL IND. E COM. DE MOV
 "VALOR: FOB en el CSV = R$ 224.898,18 (bruto de factura); DESCUENTO R$ 1.416,04 = AJUSTE A DEDUCIR en caratula (regla descuentos). El descuento = valor de los repuestos (lineas 160..., 510..., Mesa Monaco V1 710289001).",
 "CRT BR.1972.13179 (GINSA, Arapongas 13/11/2026): 998 volumenes, PB 26.664,80 / PN 25.704,926, R$ 223.482,14. FLETE USD 1.760,00 y SEGURO USD 80,00 (destinatario) -> en REALES (cotiz. DNIT 23/12/2026: USD 6.196,04 / R$ 1.095,63): FLETE R$ 9.953,21, SEGURO R$ 452,42. DU-E 26BR002.343.606-7. Despachante BR: NC Nova Consultoria.",
 "CERTIFICADO DE ORIGEN DIGITAL BR051A1826QO03852900 (FIEP) - DEFINITIVO firmado 23/12/2026 (coincide con el provisorio): 9403.50 60 un R$ 6.709,20 / 9403.60 326 un R$ 217.174,52 / 9403.91 16 un R$ 991,74 = R$ 224.875,46. Items 1-3 (9403): CERTIFICADORIGEN=BR051A1826QO03852900.",
-"ACCESORIOS (4 lineas, R$ 22,72, NO amparados por el CO -> SIN ACUERDO): tapa adhesiva 3919.90.90; tornillo Philips 7318.12.00 (factura 8305.20 = grapas); manija de cuero 4205.00.00 (factura 4202.21 = bolsos); boton de aluminio pulido 8302.42.00 (factura 7604.29 = barras). Confianza MEDIA: confirmar con el usuario.",
+"ACCESORIOS (4 lineas, R$ 22,72, NO amparados por el CO -> SIN ACUERDO): tapa adhesiva 3919.90.90; tornillo Philips 7318.12.00 (factura 8305.20 = grapas); manija de cuero 9403.99.00 = parte identificable de mueble, no excluida por Nota 1 d) Cap. 94 (factura 4202.21 = bolsos); boton de aluminio pulido 8302.42.00 (factura 7604.29 = barras); tornillo y boton excluidos del Cap. 94 por Nota 1 d) (uso general, Nota 2 Secc. XV). Confianza MEDIA: confirmar con el usuario.",
 "Unidad 07; cantidad estadistica = unidades. Marca LINEA BRASIL (proveedor). Pesos por linea del packing list draft v2 (ajuste de redondeo en el item mayor)."]
 os.chdir(R+"/salidas"); out="ORDEN_NOTAS_OLIER_LINEA_BRASIL_LB3732-2026"
 generar_orden_notas(filas,notas,out+".xlsx"); generar_csv(filas,out+".csv")

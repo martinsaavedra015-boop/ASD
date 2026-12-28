@@ -417,3 +417,6 @@ NCM, cantidades, origen, acuerdo, marca, sufijos, documentos a presentar
   Bean Essence 3304.99.90 HCNSO-008601-01 07/04/2031; Glacier HA Serum 3304.99.10 HCNSO-008604-01 07/04/2031;
   Soybean Milk Serum 3304.99.90 HC-015109-01 16/06/2031; Bean Sun Serum 50ML 3304.99.90 HC-014934-01 17/04/2031;
   Centella Cleansing Foam 3401.30 HCNSO-008599-01 07/04/2031 (unico en el dictamen MIC). Sin registro: Bean Cream, Centella Toner.
+- Antecedente 26DNVPDN0108292B (autorizada 09/12/2026, MS_PY_GAE_010_261022B, aerop. Pettirossi, guia GGLL9887):
+  MIXSOON COLLAGEN GLASS SKIN MASK / MASCARILLA DE COLAGENO PARA PIEL DE CRISTAL 80ML, 3304.99.90,
+  HCNSO-013365-01 vence 01/12/2031. En Documentos de la VUI cada registro va como NOTA con su numero.

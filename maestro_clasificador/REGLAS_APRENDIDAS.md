@@ -408,3 +408,12 @@ NCM, cantidades, origen, acuerdo, marca, sufijos, documentos a presentar
   para licencia previa MIC" (modelo del usuario, datos importador/factura/fecha + tabla nombre comercial/registro).
   Generador historial/gen_dictamen_mic_parket_gae008.py. Adjuntos: registro, INTN, habilitacion, libre venta,
   responsables, BPF, MADES/licencia ambiental.
+- Planilla Amalfi/mixsoon: formato vigente = PLANILLA1.xlsx del usuario (28/12/2026), reemplaza al de GAE_007:
+  B NCM | C DESCRIPCION (de factura) | D R.S | E VENCIMIENTO | F NOMBRE (nombre del registro) | G FABRICANTE |
+  H MARCA | I UNID | J P. TOTAL | K P. NETO | L P. BRUTO; encabezado fila 4; totales =SUM, FOC negativo y total.
+  Generador historial/gen_planilla1_ms_amalfi_gae008.py.
+- NCM y registros MIXSOON segun PLANILLA1 del usuario (mandan): Eye Patch 3304.99.90 en tramite 24120-2026;
+  Bean Cleansing Oil 3304.99.90 (NO 3401.30, no lleva licencia previa MIC) HCNSO-008600-01 07/04/2031;
+  Bean Essence 3304.99.90 HCNSO-008601-01 07/04/2031; Glacier HA Serum 3304.99.10 HCNSO-008604-01 07/04/2031;
+  Soybean Milk Serum 3304.99.90 HC-015109-01 16/06/2031; Bean Sun Serum 50ML 3304.99.90 HC-014934-01 17/04/2031;
+  Centella Cleansing Foam 3401.30 HCNSO-008599-01 07/04/2031 (unico en el dictamen MIC). Sin registro: Bean Cream, Centella Toner.

@@ -14,8 +14,7 @@ put(t0.rows[2].cells[1].paragraphs[0],"MS_PY_GAE_008_261001")
 put(t0.rows[3].cells[1].paragraphs[0],"16/12/2026")
 L=[("MIXSOON CENTELLA ASIATICA / CLEANSING FOAM / ESPUMA LIMPIADORA (Centella Cleansing Foam 150ml)","HCNSO-008599-01"),
    ("MIXSOON CENTELLA ASIATICA / CLEANSING FOAM / ESPUMA LIMPIADORA (Centella Cleansing Foam Miniature 20ml)","HCNSO-008599-01"),
-   ("MIXSOON BEAN CLEANSING OIL / ACEITE LIMPIADOR (Bean Cleansing Oil 100ml)","COMPLETAR"),
-   ("MIXSOON BEAN CLEANSING OIL / ACEITE LIMPIADOR (Bean Cleansing Oil Miniature 20ml)","COMPLETAR")]
+]  # Bean Cleansing Oil va en 3304.99.90 (PLANILLA1 del usuario): no lleva licencia previa
 t1=d.tables[1]
 for i,(n,r) in enumerate(L,1):
     c=t1.rows[i].cells

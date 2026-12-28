@@ -23,7 +23,7 @@ for l in L: filas.append(dict(zip("ABCDEFGHIJKLMNO",[str(l["q"]),fd(l["fob"]),"M
 USD,BRL=float(sys.argv[3]),float(sys.argv[4])   # cotizacion DNIT Gs por USD y por R$
 fl=round(3480*USD/BRL,2); se=round(60*USD/BRL,2)
 notas=[f"OPERACION: OLIER S.A. (RUC 80026692-7) - PAULA E OLIVEIRA MOVEIS LTDA (CNPJ 16.895.894/0001-65, Tocantins MG). Commercial invoice 108232 del 05/10/2026 (archivo LNP-458-26), FCA TOCANTINS, MONEDA REAL. Pago IN ADVANCE (anticipado). 21 lineas, {Q} unidades (sillas y banquetas de madera tapizadas), R$ {fd(F)}. 301 volumenes, PB 3.519,09 / PN 2.867,65, 91,39 m3.",
-f"CRT BR.3706.00602 (TRIN S.A., Foz do Iguacu, 03/12/2026): FLETE USD 3.480,00 y SEGURO USD 60,00 (destinatario) -> en REALES (cotiz. DNIT USD {fd(USD)} / R$ {fd(BRL)}): FLETE R$ {fd(fl)}, SEGURO R$ {fd(se)}. DU-E 26BR0023836600. Despachante BR: TK Brasil Desp.",
+f"CRT BR.3706.00602 (TRIN S.A., Foz do Iguacu, 03/12/2026): FLETE USD 3.480,00 y SEGURO USD 60,00 (destinatario) -> en REALES (cotiz. DNIT 28/12/2026 USD {fd(USD)} / R$ {fd(BRL)}): FLETE R$ {fd(fl)}, SEGURO R$ {fd(se)}. DU-E 26BR0023836600. Despachante BR: TK Brasil Desp.",
 f"CERTIFICADO DE ORIGEN DIGITAL {CO} (FIEMG, 23/12/2026), factura 108232, 21 ordenes 9401.61.00 = mismos valores que la factura: ampara TODO. Item 1: CERTIFICADORIGEN={CO}.",
 "NCM 9401.61.00.000V (asientos con armazon de madera, con relleno) = NCM de factura y CO. Unidad 07, estadistica = unidades. Marca PAULA OLIVEIRA (proveedor, sin marca en factura). Pesos por linea del packing list."]
 os.chdir(R+"/salidas"); out="ORDEN_NOTAS_OLIER_PAULA_OLIVEIRA_108232"

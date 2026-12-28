@@ -31,7 +31,7 @@ p.add_run("502284").bold=True
 p.add_run(", ingresados ante la Administración de Aduana de ")
 p.add_run("SOLUCION LOGISTICA").bold=True
 p.add_run(", tramitada mediante la Solicitud VUI N° ")
-p.add_run("26VUISOL__________").bold=True
+p.add_run("26VUISOL0115207S").bold=True
 p.add_run(".")
 p=P(al=WD_ALIGN_PARAGRAPH.JUSTIFY,ind=Cm(1.5),sp=0)
 p.add_run("Sin otro particular, hago propicia la ocasión para saludarlo muy atentamente con el respeto que Ud., se merece.")

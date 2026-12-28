@@ -56,7 +56,7 @@ notas=["OPERACION: ATENAS ENERGIA S.A. (RUC 80040465-3) - ELECON INDUSTRIA E COM
 "CRT BR-3592-00073 (Rayo Transporte S.R.L., Guarulhos 18/12/2026): 115 volumenes, PB 28.373,82 / PN 27.022,69 kg, EXW USD 68.051,63. Flete destinatario: Guarulhos-Ciudad del Este 1.575,00 + Ciudad del Este-Asuncion 525,00 = USD 2.100,00. Aduanas: Multilog Foz / ANNP Ciudad del Este. DU-E: no figura en el CRT (pendiente).",
 "FLETE A DECLARAR: USD 2.100,00 del CRT (regla: CRT con flete). Si llega factura del AGENTE (ej. Aludra) con flete, ver excepcion Atenas 597 (parte exenta). SEGURO: 1 % FOB = USD 680,52 (criterio Atenas 597) salvo poliza.",
 "CLASIFICACION (igual a Atenas 928379 V2 segun CO): electroducto 2 1/2 COD 19410 en 7306.30.90.000X; electroductos 1/2 a 2 pulg en 7306.90.90.000G; curvas 7307.19.20.000B; mano francesa/canal/chumbador 7326.19.00.000E; abrazaderas 7326.90.90.000Y. Factura con las mismas NCM.",
-"7306: unidad estadistica KG -> cantidad estadistica = kg neto (item y subitems). LPI ACERO (Res. MIC 892/2011): item 7306.30.90 (189 u, 3.591 kg neto, FOB 8.057,07) -> nueva solicitud VUI siderurgicos + nota MIC (AUTOLPIACERO=).",
+"7306: unidad estadistica KG -> cantidad estadistica = kg neto (item y subitems). LPI ACERO (Res. MIC 892/2011): item 7306.30.90 (189 u, 3.591 kg neto, FOB 8.057,07) -> solicitud VUI siderurgicos 26VUISOL0115207S (AUTOLPIACERO=26VUISOL0115207S en item 7306.30.90).",
 "PESOS: por linea del romaneio (pedido 502284), columnas PESO BRUTO / PESO LIQUIDO invertidas en el romaneio (neto = menor). Totales ajustados a CRT.",
 "CERTIFICADO DE ORIGEN MERCOSUR: pendiente -> CERTIFICADORIGEN en todos los items (si el CO trae otra NCM, avisar)."]
 os.chdir(R+"/salidas"); out="ORDEN_NOTAS_ATENAS_ELECON_502284"

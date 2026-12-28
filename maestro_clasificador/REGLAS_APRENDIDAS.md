@@ -394,3 +394,8 @@ NCM, cantidades, origen, acuerdo, marca, sufijos, documentos a presentar
 - 26DNVPDN0106755D (01/12/2026, TV_PY_GAE_002, TTVV): toner HCNSO-010405-01, cleanser 3401.30
   HCNSO-010406-01, daily mask HCNSO-010404-01, cream HCNSO-010403-01 (vencen 14/07/2031); serum
   HC-015828-01, SPF50 HC-015839-01 (vencen 12/11/2031).
+- Planilla DINAVISA de Amalfi/mixsoon: usar el formato del usuario PLANILLA_MS_PY_GAE_007_260904.xlsx
+  (Hoja1, fila 3: P.A, R.S., VENCIMIENTO, DESCRIPCION, FABRICANTE, MARCA, ACLARACION=1, PRESENTACION=contenido,
+  UNIDADES, P. TOTAL, P. NETO, P. BRUTO; una fila por linea de factura; totales =SUM; debajo FOC en negativo y
+  total a pagar). R.S. y vencimiento "-" si no hay registro. Generador: historial/gen_planilla_ms_amalfi_gae008.py
+  (edita el XML del modelo).

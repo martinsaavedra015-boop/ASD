@@ -10,7 +10,7 @@ L=[(P90,"-",None,"Bean Hydrogel Eye Patch [60ea]_Renewal","60 UNID",1440,12096.0
 (P10,"-",None,"Soybean Milk Serum [30ml]","30ML",550,4125.00,62.48,68.80),
 (P90,"-",None,"Bean Sun Serum","-",1000,7800.00,90.11,99.22),
 (P34,"-",None,"Bean Cleansing Oil [100ml]","100ML",1700,7650.00,215.84,237.67),
-(P34,"-",None,"Centella Cleansing Foam [150ml]","150ML",1500,8100.00,345.90,380.88),
+(P34,"HCNSO-008599-01",47945,"MIXSOON CENTELLA ASIATICA / CLEANSING FOAM / ESPUMA LIMPIADORA 150ML","150ML",1500,8100.00,345.90,380.88),
 (P10,"-",None,"Bean Essence [20ml]","20ML",1434,7743.60,131.64,144.95),
 (P10,"-",None,"Glacier Water Hyaluronic Acid Serum [30ml]","30ML",1000,4500.00,112.41,123.78),
 (P10,"-",None,"Bean Cream [25ml]","25ML",2000,9000.00,105.37,116.03),
@@ -19,7 +19,7 @@ L=[(P90,"-",None,"Bean Hydrogel Eye Patch [60ea]_Renewal","60 UNID",1440,12096.0
 (P10,"HCNSO-012111-01",48113,TM+" (17)","50ML",512,3379.20,58.97,64.93),
 (P90,"-",None,"Bean Sun Serum (FOC)","-",400,3120.00,36.04,39.69),
 (P34,"-",None,"Bean Cleansing Oil Miniature(No Box) [20ml]","20ML",2000,2160.00,68.57,75.50),
-(P34,"-",None,"Centella Cleansing Foam Miniature [20ml]","20ML",1600,1264.00,67.80,74.66)]
+(P34,"HCNSO-008599-01",47945,"MIXSOON CENTELLA ASIATICA / CLEANSING FOAM / ESPUMA LIMPIADORA MINIATURE 20ML","20ML",1600,1264.00,67.80,74.66)]
 FOC=-13302.40
 assert sum(l[5] for l in L)==19648 and abs(sum(l[6] for l in L)-81517)<.01
 assert abs(sum(l[7] for l in L)-1753.65)<.02 and abs(sum(l[8] for l in L)-1931)<.02, (sum(l[7] for l in L),sum(l[8] for l in L))

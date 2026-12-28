@@ -399,3 +399,12 @@ NCM, cantidades, origen, acuerdo, marca, sufijos, documentos a presentar
   UNIDADES, P. TOTAL, P. NETO, P. BRUTO; una fila por linea de factura; totales =SUM; debajo FOC en negativo y
   total a pagar). R.S. y vencimiento "-" si no hay registro. Generador: historial/gen_planilla_ms_amalfi_gae008.py
   (edita el XML del modelo).
+- Registros Amalfi conocidos (28/12/2026): MIXSOON CENTELLA ASIATICA CLEANSING FOAM HCNSO-008599-01 vence
+  07/04/2031 (INTN informe MEDI 251/2026). KOOSWALLA TEA TREE ESSENCE (Guangdong Kangwei p/ Guangzhou Kooswalla),
+  vencen 20/08/2031: argan oil HCNSO-011166-01, hair mask -011167-01, shampoo -011168-01, conditioner -011169-01,
+  purifying shampoo -011170-01. En tramite: 25261-2026 MIXSOON SOONDY esencia centella; 22847-2026 DR.ALTHEA
+  green tea fresh sunscreen.
+- Licencia previa MIC (cosmeticos tensoactivos 3401.30 de Amalfi): DINAVISA FOR-DGV-040 "Solicitud de dictamen
+  para licencia previa MIC" (modelo del usuario, datos importador/factura/fecha + tabla nombre comercial/registro).
+  Generador historial/gen_dictamen_mic_parket_gae008.py. Adjuntos: registro, INTN, habilitacion, libre venta,
+  responsables, BPF, MADES/licencia ambiental.

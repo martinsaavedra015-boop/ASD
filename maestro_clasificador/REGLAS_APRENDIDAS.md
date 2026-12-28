@@ -86,7 +86,7 @@ error. "Revisa todo antes de enviarme": validar cada archivo antes de mandarlo.
 - Formato de entrega: tabla por item con sufijos del item + subfijos.
 - Cosmeticos 3304.99.10: NA01 cremas de belleza, NA02 cremas nutritivas,
   NA03 lociones tonicas, NA00 ninguna. NB envase: 01 rociador, 02 dosificador,
-  03 ampollas, 04 potes, 05 pomos, 06 latas, 07 tubos, 00. NC00.
+  03 ampollas, 04 potes, 05 pomos (= TUBOS, no existe NB07 en KITAPP), 06 latas, 00. NC00.
   ZA = contenido neto en ml por envase, ZB = envases por caja.
 - 3304.99.90: NA05 antisolares (+ NB envase); mascarilla NA00-NB00.
 - Sufijos de item 3304: `OPCIO1=ISCPOSICION NO=MUESTRAS OPCIO1=PRODDIVERSOS`

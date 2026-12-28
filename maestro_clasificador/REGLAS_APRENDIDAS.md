@@ -384,3 +384,13 @@ NCM, cantidades, origen, acuerdo, marca, sufijos, documentos a presentar
   (ej. repuestos/accesorios) van en items aparte SIN ACUERDO. Confirmado por el usuario.
 - Accesorios de muebles: tornillos (73.18) y herrajes de metal (83.02) salen del Cap. 94 (Nota 1 d);
   partes de cuero identificables para el mueble -> 9403.99.
+
+## Amalfi / PARKET INC (marcas MIXSOON y TTVV) - antecedentes DINAVISA (28/12/2026)
+- Fabricante en DINAVISA = PARKET INC; marca MIXSOON (facturas MS_PY_GAE_xxx) o TTVV (TV_PY_GAE_xxx).
+  Formato: presentacion UNIDAD, aclaracion = contenido (50ML, 30ML, 35G), una linea por producto.
+- 26DNVPDN0100342M (19/11/2026, MS_PY_GAE_009): Tinted Moisturizer 3304.99.10 HCNSO-012111-01 vence
+  22/09/2031; Soondy Esencia Centella 30ML 3304.99.90 en tramite 25261-2026; Bean Collagen Hydrogel Mask
+  35G 3304.99.90 HC-015726-01 vence 30/10/2031.
+- 26DNVPDN0106755D (01/12/2026, TV_PY_GAE_002, TTVV): toner HCNSO-010405-01, cleanser 3401.30
+  HCNSO-010406-01, daily mask HCNSO-010404-01, cream HCNSO-010403-01 (vencen 14/07/2031); serum
+  HC-015828-01, SPF50 HC-015839-01 (vencen 12/11/2031).

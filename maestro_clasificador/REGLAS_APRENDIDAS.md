@@ -427,3 +427,6 @@ NCM, cantidades, origen, acuerdo, marca, sufijos, documentos a presentar
   50ML 3304.99.10 HCNSO-008598-01 07/04/2031; PDRN Reju 5000 Cream 20G 3304.99.10 HCNSO-008782-01 17/04/2031;
   Green Tea Fresh Sunscreen 45ML 3304.99.90 HC-015740-01 05/11/2031 (ya no en tramite 22847-2026).
   345 Relief Cream 50ML (GAE008) NO esta en estos registros.
+- Olier / PAULA E OLIVEIRA MOVEIS (Tocantins MG): sillas/banquetas madera tapizadas 9401.61.00.000V MERCOSUR,
+  1 item con subitems; factura 108232 (archivo LNP-458-26), FCA, reales; CRT TRIN con flete/seguro USD -> a reales.
+  Marca = PAULA OLIVEIRA (proveedor). Generador historial/gen_olier_paula_oliveira_108232.py (args: factura PL USD BRL).

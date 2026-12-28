@@ -420,3 +420,10 @@ NCM, cantidades, origen, acuerdo, marca, sufijos, documentos a presentar
 - Antecedente 26DNVPDN0108292B (autorizada 09/12/2026, MS_PY_GAE_010_261022B, aerop. Pettirossi, guia GGLL9887):
   MIXSOON COLLAGEN GLASS SKIN MASK / MASCARILLA DE COLAGENO PARA PIEL DE CRISTAL 80ML, 3304.99.90,
   HCNSO-013365-01 vence 01/12/2031. En Documentos de la VUI cada registro va como NOTA con su numero.
+- Antecedente DR.ALTHEA 26DNVPDN0107197E (autorizada 10/12/2026, GAE007, fabricante THE PURE LAB CO., LTD, marca
+  DR. ALTHEA, guia GGLL10801): 345 Relief Serum 30ML 3304.99.10 HC-015727-01 vence 31/10/2031; 345 Relief Cream
+  Mist 100ML 3304.99.10 HC-015091-01 09/06/2031; Pure Grinding Cleansing Balm 50ML 3401.30 HCNSO-008605-01
+  07/04/2031; Pore Refresh Grinding Cleansing Balm 50ML 3401.30 HCNSO-008602-01 07/04/2031; 147 Barrier Cream
+  50ML 3304.99.10 HCNSO-008598-01 07/04/2031; PDRN Reju 5000 Cream 20G 3304.99.10 HCNSO-008782-01 17/04/2031;
+  Green Tea Fresh Sunscreen 45ML 3304.99.90 HC-015740-01 05/11/2031 (ya no en tramite 22847-2026).
+  345 Relief Cream 50ML (GAE008) NO esta en estos registros.

@@ -430,3 +430,7 @@ NCM, cantidades, origen, acuerdo, marca, sufijos, documentos a presentar
 - Olier / PAULA E OLIVEIRA MOVEIS (Tocantins MG): sillas/banquetas madera tapizadas 9401.61.00.000V MERCOSUR,
   1 item con subitems; factura 108232 (archivo LNP-458-26), FCA, reales; CRT TRIN con flete/seguro USD -> a reales.
   Marca = PAULA OLIVEIRA (proveedor). Generador historial/gen_olier_paula_oliveira_108232.py (args: factura PL USD BRL).
+- JCDecaux: el flete puede venir en FACTURA APARTE de JCDecaux France (ej. 9010039452 del 16/12/2026,
+  "Transport costs", EUR 1.400 = PYG 10.047.448 al cambio de la factura 7.176,7484, ref. a la factura de
+  mercaderia 9000150062). Esa factura MANDA sobre la guia: FLETE = su total en PYG; FOB = total de la
+  factura de mercaderia (CPT); seguro 1 % FOB. Provisorio 260000000612 asi (29/12/2026).

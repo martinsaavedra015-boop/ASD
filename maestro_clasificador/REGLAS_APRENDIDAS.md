@@ -437,3 +437,15 @@ NCM, cantidades, origen, acuerdo, marca, sufijos, documentos a presentar
 - BL de EFECTOS PERSONALES / mudanza (antecedente usuario 30/12/2026, TCNU8687809 40HC, 295 packages):
   descripcion "<N> PACKAGES / PERSONAL EFFECTS / (EFECTOS PERSONALES) / HS-CODE: 99050000". Usar HS 9905.00
   (no 9403, que es muebles), el mismo en el campo HS y en el texto.
+- EFECTOS PERSONALES USADOS (inmigrante, equipaje no acompanado) - antecedente expediente DNIT 26000162456X
+  (Empedril, 2026, TCNU8687809, 295 bultos 7.800 kg):
+  NO se hace despacho con ORDEN/NCM, se tramita
+  ENTREGA POR EXPEDIENTE (EQNAC). Pasos: 1) nota a la Administracion de Aduana (mesa de entrada) firmada por
+  el importador casual + despachante pidiendo "ENTREGA DE EFECTOS PERSONALES Y DEL HOGAR USADOS" con bultos,
+  kg brutos, consignatario, pasaporte, carnet de admision (temporaria/permanente), registro de entrada y BL;
+  2) Registro/Resguardo informan; 3) DGFA -> Planeamiento Operativo (D.P.O.) controla documentos;
+  4) Orden de servicio DFA -> verificacion fisica (informe C.V.A./I.V.E.P.); 5) resolucion autoriza entrega
+  (Art. 225 Ley 2422/04, Art. 291 Dto 4672/05 - equipaje no acompanado, Res. DNA 570/10, Circ. DNA 18/14,
+  Ley 7143/23). Adjuntos: cedula paraguaya autenticada o pasaporte, carnet de admision de Migraciones,
+  conocimiento maritimo, constancia de inscripcion como IMPORTADOR OCASIONAL (DNIT), compromiso de
+  devolucion de contenedor ante la agencia maritima. BL: "PERSONAL EFFECTS (EFECTOS PERSONALES) HS 99050000".

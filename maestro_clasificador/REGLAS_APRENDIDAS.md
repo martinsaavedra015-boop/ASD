@@ -434,3 +434,6 @@ NCM, cantidades, origen, acuerdo, marca, sufijos, documentos a presentar
   "Transport costs", EUR 1.400 = PYG 10.047.448 al cambio de la factura 7.176,7484, ref. a la factura de
   mercaderia 9000150062). Esa factura MANDA sobre la guia: FLETE = su total en PYG; FOB = total de la
   factura de mercaderia (CPT); seguro 1 % FOB. Provisorio 260000000612 asi (29/12/2026).
+- BL de EFECTOS PERSONALES / mudanza (antecedente usuario 30/12/2026, TCNU8687809 40HC, 295 packages):
+  descripcion "<N> PACKAGES / PERSONAL EFFECTS / (EFECTOS PERSONALES) / HS-CODE: 99050000". Usar HS 9905.00
+  (no 9403, que es muebles), el mismo en el campo HS y en el texto.

@@ -12,7 +12,7 @@ p("Tengo el agrado de dirigirme a Usted, con el objeto de solicitar se sirva aut
   "ENTREGA DE EFECTOS PERSONALES Y DEL HOGAR USADOS, consistente en (219) BULTOS de EFECTOS PERSONALES USADOS "
   "con 3.284 Kilos Brutos, contenidos en el contenedor FANU3039492 (precinto HLD2952260), consignado al/a la Sr./Sra. "
   "[NOMBRE DEL CONSIGNATARIO], [INMIGRANTE CON CARNET DE ADMISION TEMPORARIA/PERMANENTE N° ...] / [CEDULA DE IDENTIDAD N° ...], "
-  "con Registro de Entrada Exterior N° [..........], amparado por el CONOCIMIENTO N° [BL HAPAG-LLOYD], procedente de [PUERTO/PAIS DE ORIGEN].")
+  "con Registro de Entrada Exterior N° [..........], amparado por el CONOCIMIENTO N° [BL HAPAG-LLOYD], procedente de VALENCIA - ESPAÑA, con transbordo en Buenos Aires (buque CONAY II viaje 2701, arribo estimado a Asuncion el 12/01/2027).")
 p("La presente solicitud se fundamenta en el Art. 225 de la Ley N° 2422/04 Código Aduanero, el Art. 291 del Decreto N° 4672/05 "
   "(equipaje no acompañado), la Resolución DNA N° 570/10, la Circular DNA N° 18/14 y la Ley N° 7143/23, tratándose de efectos "
   "personales usados no destinados al comercio, cuyo propietario no detenta la condición de comerciante.")

@@ -21,7 +21,7 @@ for r in rows:
         r[5]=fd(KG[r[4].split()[-1]])
     filas.append(dict(zip("ABCDEFGHIJKLMNO",r)))
 notas=["OPERACION: NILCOS S.R.L. - LABORATORIO BALLERINA LTDA (Chile). Facturas 4557 (USD 22.402,00, 2.300 cajas), 4558 (USD 3.331,20, 355 cajas), 4559 (USD 2.535,00, 300 cajas), 20/11/2026, FCA, vencimiento 18/02/2027 (90 dias) = A CREDITO. EXP 360/26. Total USD 28.268,20, 2.955 cajas, neto 22.777,50 / bruto 24.762,98.",
-"CRT SCL44726 (Latino America S.R.L., 30/11/2026): FLETE = USD 2.600,00 del CRT (390 + 2.210). SEGURO por cuenta del importador: poliza (pendiente).",
+"CRT SCL44726 (Latino America S.R.L., 30/11/2026): FLETE = USD 2.600,00 del CRT (390 + 2.210). Factura Latino America 001-001-0004007 (24/12/2026) USD 2.665 (1.950 exento + 715 gravado) NO se usa: manda el CRT. SEGURO = USD 59,36 factura Latino America 001-001-0004008 (24/12/2026, poliza CRT SCL44726).",
 "DINAVISA solicitud 5230347 (PENDIENTE, agrupada por partida, aduana EMPEDRIL S.A.): AUTODINAVISA por item al aprobarse. Autorizacion Labach Paraguay (S/N 10/12/2026): HCNSO-006434-01, HCNSO-012966-02, HCNSO-012965-02, HC-011212-01.",
 "CERTIFICADOS DE ORIGEN ACE 35: pendientes -> CERTIFICADORIGEN en los 3 items.",
 "Cant. declarada CAJAS (16). Estadistica: 3305 = envases; 3401.30 = KG NETO (exigido por KITAPP).",

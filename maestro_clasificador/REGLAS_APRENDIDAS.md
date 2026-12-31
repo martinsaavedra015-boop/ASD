@@ -449,3 +449,6 @@ NCM, cantidades, origen, acuerdo, marca, sufijos, documentos a presentar
   Ley 7143/23). Adjuntos: cedula paraguaya autenticada o pasaporte, carnet de admision de Migraciones,
   conocimiento maritimo, constancia de inscripcion como IMPORTADOR OCASIONAL (DNIT), compromiso de
   devolucion de contenedor ante la agencia maritima. BL: "PERSONAL EFFECTS (EFECTOS PERSONALES) HS 99050000".
+- PUERTO SEGURO FLUVIAL, dato real 30/12/2026 (Nilcos/Eazzz HK26350, despacho 20837T, 1x40HC MSDU6637064,
+  cotiz. 6.293,65): factura 001-001-0094038 = tasa import fluvial FCL 830.762 + manipuleo 138.460 + PBIP 152.306
+  + bascula 138.460 + enlace Sofia 103.845 = Gs 1.363.833 IVA incl. Fotocopias (MM, Pto. Seguro) Gs 36.000.
